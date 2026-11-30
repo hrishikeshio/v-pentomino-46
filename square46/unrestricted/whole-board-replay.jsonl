@@ -1,0 +1,862 @@
+{"caps": "0008", "profile": "2222", "result": "prefix filter"}
+{"caps": "0017", "profile": "2222", "result": "prefix filter"}
+{"caps": "0026", "profile": "2222", "result": "prefix filter"}
+{"caps": "0035", "profile": "2222", "result": "prefix filter"}
+{"caps": "0044", "profile": "2222", "result": "prefix filter"}
+{"caps": "0107", "profile": "2222", "result": "prefix filter"}
+{"caps": "0116", "profile": "2222", "result": "sixteen-row arms"}
+{"caps": "0125", "profile": "2222", "result": "sixteen-row arms"}
+{"caps": "0134", "counts": ["isometry 6; 17 cycles 153 central calls 31 charge exclusions 0 corner exclusions 0 suffix hits 3 repeated partial tilings"], "profile": "2222", "result": "physical center"}
+{"caps": "0143", "counts": ["isometry 3; 11 cycles 1236 central calls 33 charge exclusions 0 corner exclusions 2 suffix hits 26 repeated partial tilings"], "profile": "2222", "result": "physical center"}
+{"caps": "0152", "counts": ["isometry 3; 17 cycles 0 central calls 71 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2222", "result": "physical center"}
+{"caps": "0161", "profile": "2222", "result": "sixteen-row arms"}
+{"caps": "0206", "counts": ["isometry 3; 472 cycles 1438532 central calls 10668 charge exclusions 0 corner exclusions 20231 suffix hits 23979 repeated partial tilings"], "profile": "2222", "result": "physical center"}
+{"caps": "0215", "counts": ["isometry 5; 601 cycles 1905417 central calls 15187 charge exclusions 0 corner exclusions 28796 suffix hits 31138 repeated partial tilings"], "profile": "2222", "result": "physical center"}
+{"caps": "0224", "counts": ["isometry 5; 1224 cycles 1905669 central calls 23095 charge exclusions 0 corner exclusions 28772 suffix hits 31148 repeated partial tilings"], "profile": "2222", "result": "physical center"}
+{"caps": "0233", "counts": ["isometry 5; 1995 cycles 1899194 central calls 39168 charge exclusions 0 corner exclusions 28796 suffix hits 31030 repeated partial tilings"], "profile": "2222", "result": "physical center"}
+{"caps": "0242", "counts": ["isometry 1; 868 cycles 1748459 central calls 25682 charge exclusions 0 corner exclusions 24546 suffix hits 28359 repeated partial tilings"], "profile": "2222", "result": "physical center"}
+{"caps": "0305", "counts": ["isometry 3; 2184 cycles 4237293 central calls 101181 charge exclusions 0 corner exclusions 72924 suffix hits 65011 repeated partial tilings"], "profile": "2222", "result": "physical center"}
+{"caps": "0314", "counts": ["isometry 5; 1499 cycles 4823838 central calls 87632 charge exclusions 0 corner exclusions 79340 suffix hits 72518 repeated partial tilings"], "profile": "2222", "result": "physical center"}
+{"caps": "0323", "counts": ["isometry 1; 3064 cycles 4766002 central calls 138002 charge exclusions 0 corner exclusions 79587 suffix hits 71857 repeated partial tilings"], "profile": "2222", "result": "physical center"}
+{"caps": "0404", "counts": ["isometry 0; 2276 cycles 6224627 central calls 385619 charge exclusions 0 corner exclusions 124372 suffix hits 91150 repeated partial tilings"], "profile": "2222", "result": "physical center"}
+{"caps": "1115", "counts": ["isometry 0; 2 cycles 0 central calls 24 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2222", "result": "physical center"}
+{"caps": "1124", "counts": ["isometry 6; 57 cycles 12 central calls 432 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2222", "result": "physical center"}
+{"caps": "1133", "counts": ["isometry 2; 92 cycles 10514 central calls 1698 charge exclusions 0 corner exclusions 66 suffix hits 220 repeated partial tilings"], "profile": "2222", "result": "physical center"}
+{"caps": "1214", "counts": ["isometry 3; 450 cycles 3373470 central calls 25585 charge exclusions 0 corner exclusions 41431 suffix hits 57616 repeated partial tilings"], "profile": "2222", "result": "physical center"}
+{"caps": "1223", "counts": ["isometry 3; 781 cycles 3601149 central calls 36521 charge exclusions 0 corner exclusions 41172 suffix hits 61972 repeated partial tilings"], "profile": "2222", "result": "physical center"}
+{"caps": "1232", "counts": ["isometry 1; 602 cycles 3073806 central calls 26510 charge exclusions 0 corner exclusions 41084 suffix hits 52584 repeated partial tilings"], "profile": "2222", "result": "physical center"}
+{"caps": "1313", "counts": ["isometry 1; 758 cycles 8768083 central calls 134328 charge exclusions 0 corner exclusions 134767 suffix hits 135122 repeated partial tilings"], "profile": "2222", "result": "physical center"}
+{"caps": "2222", "counts": ["isometry 0; 1238 cycles 8463008 central calls 46578 charge exclusions 0 corner exclusions 155348 suffix hits 120989 repeated partial tilings"], "profile": "2222", "result": "physical center"}
+{"caps": "0007", "profile": "2223", "result": "prefix filter"}
+{"caps": "0016", "profile": "2223", "result": "prefix filter"}
+{"caps": "0025", "profile": "2223", "result": "prefix filter"}
+{"caps": "0034", "profile": "2223", "result": "prefix filter"}
+{"caps": "0106", "profile": "2223", "result": "sixteen-row arms"}
+{"caps": "0115", "profile": "2223", "result": "sixteen-row arms"}
+{"caps": "0124", "profile": "2223", "result": "sixteen-row arms"}
+{"caps": "0133", "counts": ["isometry 3; 50 cycles 0 central calls 125 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "0142", "counts": ["isometry 3; 40 cycles 0 central calls 389 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "0151", "counts": ["isometry 7; 7 cycles 0 central calls 212 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "0160", "profile": "2223", "result": "sixteen-row arms"}
+{"caps": "0205", "counts": ["isometry 3; 1922 cycles 159512 central calls 28800 charge exclusions 0 corner exclusions 611 suffix hits 2998 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "0214", "counts": ["isometry 3; 4333 cycles 344545 central calls 73463 charge exclusions 0 corner exclusions 2304 suffix hits 5889 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "0223", "counts": ["isometry 5; 5735 cycles 664523 central calls 115462 charge exclusions 0 corner exclusions 8232 suffix hits 10363 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "0232", "counts": ["isometry 5; 4916 cycles 664275 central calls 124678 charge exclusions 0 corner exclusions 8232 suffix hits 10363 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "0241", "counts": ["isometry 7; 730 cycles 1689 central calls 15160 charge exclusions 0 corner exclusions 0 suffix hits 64 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "0250", "counts": ["isometry 7; 17 cycles 0 central calls 71 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "0304", "counts": ["isometry 6; 5405 cycles 492882 central calls 162281 charge exclusions 0 corner exclusions 15899 suffix hits 6792 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "0313", "counts": ["isometry 1; 6487 cycles 939381 central calls 283427 charge exclusions 0 corner exclusions 11296 suffix hits 13903 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "0322", "counts": ["isometry 1; 5879 cycles 270088 central calls 157159 charge exclusions 0 corner exclusions 2195 suffix hits 3489 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "0331", "counts": ["isometry 7; 1192 cycles 8173 central calls 12337 charge exclusions 0 corner exclusions 2 suffix hits 330 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "0340", "counts": ["isometry 1; 28 cycles 6919 central calls 1189 charge exclusions 0 corner exclusions 0 suffix hits 92 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "0403", "counts": ["isometry 2; 3727 cycles 2738624 central calls 119216 charge exclusions 0 corner exclusions 80032 suffix hits 39772 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "0412", "counts": ["isometry 1; 2633 cycles 134568 central calls 57680 charge exclusions 0 corner exclusions 1545 suffix hits 1648 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "0421", "counts": ["isometry 2; 333 cycles 11962 central calls 2310 charge exclusions 0 corner exclusions 178 suffix hits 165 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "0430", "counts": ["isometry 2; 32 cycles 153 central calls 2471 charge exclusions 0 corner exclusions 0 suffix hits 3 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "0502", "counts": ["isometry 7; 1292 cycles 1264431 central calls 15770 charge exclusions 0 corner exclusions 15441 suffix hits 22416 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "0511", "profile": "2223", "result": "sixteen-row arms"}
+{"caps": "0520", "counts": ["isometry 6; 12 cycles 0 central calls 84 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "0601", "profile": "2223", "result": "sixteen-row arms"}
+{"caps": "0610", "profile": "2223", "result": "prefix filter"}
+{"caps": "0700", "profile": "2223", "result": "prefix filter"}
+{"caps": "1105", "counts": ["isometry 4; 4 cycles 0 central calls 8 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "1114", "counts": ["isometry 4; 56 cycles 0 central calls 165 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "1123", "counts": ["isometry 0; 122 cycles 0 central calls 1792 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "1204", "counts": ["isometry 6; 1506 cycles 110816 central calls 20299 charge exclusions 0 corner exclusions 775 suffix hits 1533 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "1213", "counts": ["isometry 7; 2023 cycles 3661694 central calls 114546 charge exclusions 0 corner exclusions 47486 suffix hits 56228 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "1222", "counts": ["isometry 7; 1747 cycles 1619838 central calls 53418 charge exclusions 0 corner exclusions 21614 suffix hits 27595 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "1231", "counts": ["isometry 7; 526 cycles 1848 central calls 4711 charge exclusions 0 corner exclusions 0 suffix hits 67 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "1240", "counts": ["isometry 1; 28 cycles 0 central calls 124 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "1303", "counts": ["isometry 6; 2341 cycles 496277 central calls 71701 charge exclusions 0 corner exclusions 15993 suffix hits 6822 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "1312", "counts": ["isometry 2; 1728 cycles 1653769 central calls 44419 charge exclusions 0 corner exclusions 55497 suffix hits 21896 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "1321", "counts": ["isometry 7; 477 cycles 5300 central calls 3720 charge exclusions 0 corner exclusions 0 suffix hits 244 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "1330", "counts": ["isometry 7; 112 cycles 1236 central calls 2348 charge exclusions 0 corner exclusions 2 suffix hits 26 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "1402", "counts": ["isometry 2; 1198 cycles 1489218 central calls 15421 charge exclusions 0 corner exclusions 52625 suffix hits 19969 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "1411", "counts": ["isometry 4; 89 cycles 38110 central calls 487 charge exclusions 0 corner exclusions 417 suffix hits 284 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "1420", "counts": ["isometry 2; 103 cycles 55 central calls 309 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "1501", "counts": ["isometry 4; 7 cycles 204 central calls 14 charge exclusions 0 corner exclusions 0 suffix hits 6 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "1510", "counts": ["isometry 4; 75 cycles 37753 central calls 31 charge exclusions 0 corner exclusions 375 suffix hits 278 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "1600", "profile": "2223", "result": "sixteen-row arms"}
+{"caps": "2203", "counts": ["isometry 6; 2179 cycles 118277 central calls 20389 charge exclusions 0 corner exclusions 844 suffix hits 1625 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "2212", "counts": ["isometry 2; 2058 cycles 1798362 central calls 51481 charge exclusions 0 corner exclusions 55612 suffix hits 25671 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "2302", "counts": ["isometry 7; 2321 cycles 1739778 central calls 42247 charge exclusions 0 corner exclusions 27889 suffix hits 30390 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "2311", "counts": ["isometry 0; 1823 cycles 35 central calls 10812 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "2320", "counts": ["isometry 4; 2034 cycles 136530 central calls 24413 charge exclusions 0 corner exclusions 371 suffix hits 2715 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "2401", "counts": ["isometry 4; 386 cycles 5912 central calls 792 charge exclusions 0 corner exclusions 175 suffix hits 135 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "2410", "counts": ["isometry 2; 652 cycles 156035 central calls 13983 charge exclusions 0 corner exclusions 3344 suffix hits 3391 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "2500", "counts": ["isometry 6; 17 cycles 0 central calls 71 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "3301", "counts": ["isometry 2; 1000 cycles 124166 central calls 13565 charge exclusions 0 corner exclusions 2362 suffix hits 2247 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "3400", "counts": ["isometry 0; 28 cycles 10514 central calls 370 charge exclusions 0 corner exclusions 66 suffix hits 220 repeated partial tilings"], "profile": "2223", "result": "physical center"}
+{"caps": "0006", "profile": "2224", "result": "prefix filter"}
+{"caps": "0015", "profile": "2224", "result": "prefix filter"}
+{"caps": "0024", "profile": "2224", "result": "prefix filter"}
+{"caps": "0033", "profile": "2224", "result": "prefix filter"}
+{"caps": "0105", "profile": "2224", "result": "sixteen-row arms"}
+{"caps": "0114", "profile": "2224", "result": "sixteen-row arms"}
+{"caps": "0123", "counts": ["isometry 3; 6 cycles 0 central calls 24 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2224", "result": "physical center"}
+{"caps": "0132", "counts": ["isometry 3; 74 cycles 0 central calls 445 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2224", "result": "physical center"}
+{"caps": "0141", "counts": ["isometry 3; 52 cycles 0 central calls 387 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2224", "result": "physical center"}
+{"caps": "0150", "profile": "2224", "result": "sixteen-row arms"}
+{"caps": "0204", "counts": ["isometry 3; 4175 cycles 55364 central calls 53683 charge exclusions 0 corner exclusions 147 suffix hits 935 repeated partial tilings"], "profile": "2224", "result": "physical center"}
+{"caps": "0213", "counts": ["isometry 3; 8434 cycles 114325 central calls 95889 charge exclusions 0 corner exclusions 304 suffix hits 1814 repeated partial tilings"], "profile": "2224", "result": "physical center"}
+{"caps": "0222", "counts": ["isometry 3; 8886 cycles 131440 central calls 125017 charge exclusions 0 corner exclusions 293 suffix hits 2172 repeated partial tilings"], "profile": "2224", "result": "physical center"}
+{"caps": "0231", "counts": ["isometry 3; 3550 cycles 88017 central calls 41443 charge exclusions 0 corner exclusions 155 suffix hits 1516 repeated partial tilings"], "profile": "2224", "result": "physical center"}
+{"caps": "0240", "counts": ["isometry 7; 203 cycles 81732 central calls 2269 charge exclusions 0 corner exclusions 1295 suffix hits 809 repeated partial tilings"], "profile": "2224", "result": "physical center"}
+{"caps": "0303", "counts": ["isometry 6; 6743 cycles 104746 central calls 169573 charge exclusions 0 corner exclusions 776 suffix hits 1328 repeated partial tilings"], "profile": "2224", "result": "physical center"}
+{"caps": "0312", "counts": ["isometry 2; 9443 cycles 3441308 central calls 202078 charge exclusions 0 corner exclusions 79826 suffix hits 57587 repeated partial tilings"], "profile": "2224", "result": "physical center"}
+{"caps": "0321", "counts": ["isometry 7; 4166 cycles 3718829 central calls 42346 charge exclusions 0 corner exclusions 107329 suffix hits 52152 repeated partial tilings"], "profile": "2224", "result": "physical center"}
+{"caps": "0330", "counts": ["isometry 1; 391 cycles 683187 central calls 8415 charge exclusions 0 corner exclusions 12004 suffix hits 10172 repeated partial tilings"], "profile": "2224", "result": "physical center"}
+{"caps": "0402", "counts": ["isometry 2; 3373 cycles 2178586 central calls 61579 charge exclusions 0 corner exclusions 45118 suffix hits 35987 repeated partial tilings"], "profile": "2224", "result": "physical center"}
+{"caps": "0411", "counts": ["isometry 7; 1811 cycles 3273505 central calls 14527 charge exclusions 0 corner exclusions 105180 suffix hits 45951 repeated partial tilings"], "profile": "2224", "result": "physical center"}
+{"caps": "0420", "counts": ["isometry 1; 213 cycles 679625 central calls 5562 charge exclusions 0 corner exclusions 11949 suffix hits 10081 repeated partial tilings"], "profile": "2224", "result": "physical center"}
+{"caps": "0501", "counts": ["isometry 4; 281 cycles 1957874 central calls 13683 charge exclusions 0 corner exclusions 43049 suffix hits 30355 repeated partial tilings"], "profile": "2224", "result": "physical center"}
+{"caps": "0510", "counts": ["isometry 7; 199 cycles 80492 central calls 1006 charge exclusions 0 corner exclusions 1420 suffix hits 803 repeated partial tilings"], "profile": "2224", "result": "physical center"}
+{"caps": "0600", "profile": "2224", "result": "sixteen-row arms"}
+{"caps": "1104", "counts": ["isometry 4; 30 cycles 8 central calls 64 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2224", "result": "physical center"}
+{"caps": "1113", "counts": ["isometry 6; 258 cycles 14922 central calls 2755 charge exclusions 0 corner exclusions 105 suffix hits 352 repeated partial tilings"], "profile": "2224", "result": "physical center"}
+{"caps": "1122", "counts": ["isometry 2; 310 cycles 7851 central calls 14820 charge exclusions 0 corner exclusions 80 suffix hits 65 repeated partial tilings"], "profile": "2224", "result": "physical center"}
+{"caps": "1203", "counts": ["isometry 3; 2296 cycles 70562 central calls 24564 charge exclusions 0 corner exclusions 178 suffix hits 1129 repeated partial tilings"], "profile": "2224", "result": "physical center"}
+{"caps": "1212", "counts": ["isometry 7; 3576 cycles 4659748 central calls 85050 charge exclusions 0 corner exclusions 135178 suffix hits 68317 repeated partial tilings"], "profile": "2224", "result": "physical center"}
+{"caps": "1221", "counts": ["isometry 7; 1712 cycles 2925203 central calls 31708 charge exclusions 0 corner exclusions 88302 suffix hits 41253 repeated partial tilings"], "profile": "2224", "result": "physical center"}
+{"caps": "1230", "counts": ["isometry 1; 175 cycles 615061 central calls 7683 charge exclusions 0 corner exclusions 10454 suffix hits 9092 repeated partial tilings"], "profile": "2224", "result": "physical center"}
+{"caps": "1302", "counts": ["isometry 2; 2556 cycles 2180471 central calls 34907 charge exclusions 0 corner exclusions 46801 suffix hits 36013 repeated partial tilings"], "profile": "2224", "result": "physical center"}
+{"caps": "1311", "counts": ["isometry 2; 1321 cycles 1620018 central calls 7464 charge exclusions 0 corner exclusions 44445 suffix hits 27376 repeated partial tilings"], "profile": "2224", "result": "physical center"}
+{"caps": "1320", "counts": ["isometry 7; 206 cycles 90544 central calls 2685 charge exclusions 0 corner exclusions 1479 suffix hits 874 repeated partial tilings"], "profile": "2224", "result": "physical center"}
+{"caps": "1401", "counts": ["isometry 2; 263 cycles 665712 central calls 3317 charge exclusions 0 corner exclusions 15436 suffix hits 10818 repeated partial tilings"], "profile": "2224", "result": "physical center"}
+{"caps": "1410", "counts": ["isometry 7; 208 cycles 80932 central calls 1028 charge exclusions 0 corner exclusions 1422 suffix hits 813 repeated partial tilings"], "profile": "2224", "result": "physical center"}
+{"caps": "1500", "counts": ["isometry 7; 55 cycles 163 central calls 30 charge exclusions 0 corner exclusions 0 suffix hits 9 repeated partial tilings"], "profile": "2224", "result": "physical center"}
+{"caps": "2202", "counts": ["isometry 2; 2362 cycles 1456412 central calls 58117 charge exclusions 0 corner exclusions 33765 suffix hits 23231 repeated partial tilings"], "profile": "2224", "result": "physical center"}
+{"caps": "2211", "counts": ["isometry 2; 2854 cycles 3683515 central calls 41896 charge exclusions 0 corner exclusions 108927 suffix hits 55369 repeated partial tilings"], "profile": "2224", "result": "physical center"}
+{"caps": "2301", "counts": ["isometry 2; 1303 cycles 724583 central calls 15225 charge exclusions 0 corner exclusions 15118 suffix hits 11276 repeated partial tilings"], "profile": "2224", "result": "physical center"}
+{"caps": "2310", "counts": ["isometry 2; 1618 cycles 824364 central calls 23140 charge exclusions 0 corner exclusions 24377 suffix hits 12906 repeated partial tilings"], "profile": "2224", "result": "physical center"}
+{"caps": "2400", "counts": ["isometry 2; 341 cycles 1055 central calls 552 charge exclusions 0 corner exclusions 2 suffix hits 21 repeated partial tilings"], "profile": "2224", "result": "physical center"}
+{"caps": "3300", "counts": ["isometry 2; 704 cycles 907 central calls 578 charge exclusions 0 corner exclusions 0 suffix hits 17 repeated partial tilings"], "profile": "2224", "result": "physical center"}
+{"caps": "0005", "profile": "2225", "result": "prefix filter"}
+{"caps": "0014", "profile": "2225", "result": "prefix filter"}
+{"caps": "0023", "profile": "2225", "result": "prefix filter"}
+{"caps": "0104", "profile": "2225", "result": "sixteen-row arms"}
+{"caps": "0113", "profile": "2225", "result": "sixteen-row arms"}
+{"caps": "0122", "counts": ["0 physical corner triples, 1622 boundary cycles, 16900 cover nodes"], "profile": "2225", "result": "projected center"}
+{"caps": "0131", "counts": ["0 physical corner triples, 715 boundary cycles, 16623 cover nodes"], "profile": "2225", "result": "projected center"}
+{"caps": "0140", "profile": "2225", "result": "sixteen-row arms"}
+{"caps": "0203", "counts": ["0 physical corner triples, 17890 boundary cycles, 185654 cover nodes"], "profile": "2225", "result": "projected center"}
+{"caps": "0212", "counts": ["0 physical corner triples, 39247 boundary cycles, 277521 cover nodes"], "profile": "2225", "result": "projected center"}
+{"caps": "0221", "counts": ["0 physical corner triples, 25663 boundary cycles, 271070 cover nodes"], "profile": "2225", "result": "projected center"}
+{"caps": "0230", "counts": ["0 physical corner triples, 2453 boundary cycles, 35741 cover nodes"], "profile": "2225", "result": "projected center"}
+{"caps": "0302", "counts": ["0 physical corner triples, 96456 boundary cycles, 523298 cover nodes"], "profile": "2225", "result": "projected center"}
+{"caps": "0311", "counts": ["0 physical corner triples, 93731 boundary cycles, 1239667 cover nodes"], "profile": "2225", "result": "projected center"}
+{"caps": "0320", "counts": ["0 physical corner triples, 20719 boundary cycles, 569729 cover nodes"], "profile": "2225", "result": "projected center"}
+{"caps": "0401", "counts": ["0 physical corner triples, 121757 boundary cycles, 998551 cover nodes"], "profile": "2225", "result": "projected center"}
+{"caps": "0410", "counts": ["0 physical corner triples, 56245 boundary cycles, 285310 cover nodes"], "profile": "2225", "result": "projected center"}
+{"caps": "0500", "counts": ["0 physical corner triples, 69713 boundary cycles, 18369 cover nodes"], "profile": "2225", "result": "projected center"}
+{"caps": "1103", "counts": ["0 physical corner triples, 2088 boundary cycles, 750283 cover nodes"], "profile": "2225", "result": "projected center"}
+{"caps": "1112", "counts": ["0 physical corner triples, 6802 boundary cycles, 1188361 cover nodes"], "profile": "2225", "result": "projected center"}
+{"caps": "1202", "counts": ["0 physical corner triples, 35896 boundary cycles, 6336915 cover nodes"], "profile": "2225", "result": "projected center"}
+{"caps": "1211", "counts": ["0 physical corner triples, 45230 boundary cycles, 1066833 cover nodes"], "profile": "2225", "result": "projected center"}
+{"caps": "1220", "counts": ["0 physical corner triples, 22563 boundary cycles, 786858 cover nodes"], "profile": "2225", "result": "projected center"}
+{"caps": "1301", "counts": ["0 physical corner triples, 83532 boundary cycles, 7864399 cover nodes"], "profile": "2225", "result": "projected center"}
+{"caps": "1310", "counts": ["0 physical corner triples, 70170 boundary cycles, 1716422 cover nodes"], "profile": "2225", "result": "projected center"}
+{"caps": "1400", "counts": ["0 physical corner triples, 98279 boundary cycles, 436553 cover nodes"], "profile": "2225", "result": "projected center"}
+{"caps": "2201", "counts": ["0 physical corner triples, 120352 boundary cycles, 6115559 cover nodes"], "profile": "2225", "result": "projected center"}
+{"caps": "2300", "counts": ["0 physical corner triples, 258112 boundary cycles, 845765 cover nodes"], "profile": "2225", "result": "projected center"}
+{"caps": "0004", "profile": "2226", "result": "prefix filter"}
+{"caps": "0013", "profile": "2226", "result": "prefix filter"}
+{"caps": "0022", "profile": "2226", "result": "prefix filter"}
+{"caps": "0103", "profile": "2226", "result": "sixteen-row arms"}
+{"caps": "0112", "profile": "2226", "result": "sixteen-row arms"}
+{"caps": "0121", "counts": ["0 physical corner triples, 275 boundary cycles, 810 cover nodes"], "profile": "2226", "result": "projected center"}
+{"caps": "0130", "profile": "2226", "result": "sixteen-row arms"}
+{"caps": "0202", "counts": ["0 physical corner triples, 10021 boundary cycles, 21794 cover nodes"], "profile": "2226", "result": "projected center"}
+{"caps": "0211", "counts": ["0 physical corner triples, 9673 boundary cycles, 21437 cover nodes"], "profile": "2226", "result": "projected center"}
+{"caps": "0220", "counts": ["0 physical corner triples, 1728 boundary cycles, 5458 cover nodes"], "profile": "2226", "result": "projected center"}
+{"caps": "0301", "counts": ["0 physical corner triples, 23676 boundary cycles, 76680 cover nodes"], "profile": "2226", "result": "projected center"}
+{"caps": "0310", "counts": ["0 physical corner triples, 10008 boundary cycles, 57981 cover nodes"], "profile": "2226", "result": "projected center"}
+{"caps": "0400", "counts": ["0 physical corner triples, 14599 boundary cycles, 9188 cover nodes"], "profile": "2226", "result": "projected center"}
+{"caps": "1102", "counts": ["0 physical corner triples, 1222 boundary cycles, 59883 cover nodes"], "profile": "2226", "result": "projected center"}
+{"caps": "1111", "counts": ["0 physical corner triples, 1932 boundary cycles, 87439 cover nodes"], "profile": "2226", "result": "projected center"}
+{"caps": "1201", "counts": ["0 physical corner triples, 11335 boundary cycles, 371155 cover nodes"], "profile": "2226", "result": "projected center"}
+{"caps": "1210", "counts": ["0 physical corner triples, 9005 boundary cycles, 36236 cover nodes"], "profile": "2226", "result": "projected center"}
+{"caps": "1300", "counts": ["0 physical corner triples, 15677 boundary cycles, 74411 cover nodes"], "profile": "2226", "result": "projected center"}
+{"caps": "2200", "counts": ["0 physical corner triples, 28488 boundary cycles, 98631 cover nodes"], "profile": "2226", "result": "projected center"}
+{"caps": "0003", "profile": "2227", "result": "prefix filter"}
+{"caps": "0012", "profile": "2227", "result": "prefix filter"}
+{"caps": "0102", "profile": "2227", "result": "sixteen-row arms"}
+{"caps": "0111", "profile": "2227", "result": "sixteen-row arms"}
+{"caps": "0120", "profile": "2227", "result": "sixteen-row arms"}
+{"caps": "0201", "counts": ["0 physical corner triples, 2562 boundary cycles, 7865 cover nodes"], "profile": "2227", "result": "projected center"}
+{"caps": "0210", "counts": ["0 physical corner triples, 836 boundary cycles, 738 cover nodes"], "profile": "2227", "result": "projected center"}
+{"caps": "0300", "counts": ["0 physical corner triples, 2480 boundary cycles, 3118 cover nodes"], "profile": "2227", "result": "projected center"}
+{"caps": "1101", "counts": ["0 physical corner triples, 266 boundary cycles, 10 cover nodes"], "profile": "2227", "result": "projected center"}
+{"caps": "1200", "counts": ["0 physical corner triples, 2222 boundary cycles, 1411 cover nodes"], "profile": "2227", "result": "projected center"}
+{"caps": "0002", "profile": "2228", "result": "prefix filter"}
+{"caps": "0011", "profile": "2228", "result": "prefix filter"}
+{"caps": "0101", "profile": "2228", "result": "sixteen-row arms"}
+{"caps": "0110", "profile": "2228", "result": "sixteen-row arms"}
+{"caps": "0200", "counts": ["0 physical corner triples, 221 boundary cycles, 0 cover nodes"], "profile": "2228", "result": "projected center"}
+{"caps": "1100", "profile": "2228", "result": "sixteen-row arms"}
+{"caps": "0001", "prefix_sha256": "6335e0cd592b2a66263b238b7c081b18e3d9fb4f491ae7eba8e2b55e96b0e880", "profile": "2229", "result": "empty profile"}
+{"caps": "0100", "prefix_sha256": "6335e0cd592b2a66263b238b7c081b18e3d9fb4f491ae7eba8e2b55e96b0e880", "profile": "2229", "result": "empty profile"}
+{"caps": "0000", "prefix_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855", "profile": "222A", "result": "empty profile"}
+{"caps": "0006", "profile": "2233", "result": "sixteen-row arms"}
+{"caps": "0015", "profile": "2233", "result": "sixteen-row arms"}
+{"caps": "0024", "counts": ["isometry 7; 51 cycles 66 central calls 1542 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "0033", "counts": ["isometry 3; 121 cycles 0 central calls 11983 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "0042", "counts": ["isometry 3; 40 cycles 0 central calls 389 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "0051", "counts": ["isometry 7; 7 cycles 0 central calls 212 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "0060", "profile": "2233", "result": "prefix filter"}
+{"caps": "0105", "counts": ["isometry 3; 180 cycles 5944 central calls 7842 charge exclusions 0 corner exclusions 0 suffix hits 292 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "0114", "counts": ["isometry 5; 343 cycles 1817 central calls 7936 charge exclusions 0 corner exclusions 0 suffix hits 2 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "0123", "counts": ["isometry 3; 1955 cycles 15398 central calls 21390 charge exclusions 0 corner exclusions 126 suffix hits 571 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "0132", "counts": ["isometry 3; 3208 cycles 21222 central calls 30163 charge exclusions 0 corner exclusions 351 suffix hits 535 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "0141", "counts": ["isometry 3; 566 cycles 12244 central calls 13957 charge exclusions 0 corner exclusions 225 suffix hits 278 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "0204", "counts": ["isometry 3; 5115 cycles 37028 central calls 57868 charge exclusions 0 corner exclusions 54 suffix hits 818 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "0213", "counts": ["isometry 3; 12056 cycles 146550 central calls 131231 charge exclusions 0 corner exclusions 804 suffix hits 2586 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "0222", "counts": ["isometry 3; 14504 cycles 139833 central calls 202133 charge exclusions 0 corner exclusions 1139 suffix hits 2336 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "0303", "counts": ["isometry 2; 7422 cycles 158550 central calls 129167 charge exclusions 0 corner exclusions 1745 suffix hits 2494 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "1005", "counts": ["isometry 0; 103 cycles 37753 central calls 295 charge exclusions 0 corner exclusions 375 suffix hits 278 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "1014", "counts": ["isometry 5; 422 cycles 20047 central calls 639 charge exclusions 0 corner exclusions 103 suffix hits 439 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "1023", "counts": ["isometry 1; 293 cycles 325 central calls 824 charge exclusions 0 corner exclusions 0 suffix hits 2 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "1032", "counts": ["isometry 5; 122 cycles 0 central calls 1028 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "1041", "counts": ["isometry 3; 11 cycles 0 central calls 67 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "1050", "profile": "2233", "result": "sixteen-row arms"}
+{"caps": "1104", "counts": ["isometry 6; 307 cycles 8953 central calls 5639 charge exclusions 0 corner exclusions 102 suffix hits 232 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "1113", "counts": ["isometry 3; 508 cycles 5718 central calls 7590 charge exclusions 0 corner exclusions 0 suffix hits 278 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "1122", "counts": ["isometry 3; 1186 cycles 15936 central calls 7841 charge exclusions 0 corner exclusions 223 suffix hits 398 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "1131", "counts": ["isometry 3; 386 cycles 18710 central calls 3733 charge exclusions 0 corner exclusions 322 suffix hits 397 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "1203", "counts": ["isometry 6; 2406 cycles 55347 central calls 24885 charge exclusions 0 corner exclusions 513 suffix hits 905 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "1212", "counts": ["isometry 2; 3780 cycles 106440 central calls 43073 charge exclusions 0 corner exclusions 1708 suffix hits 1303 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "2004", "counts": ["isometry 0; 877 cycles 37982 central calls 11293 charge exclusions 0 corner exclusions 375 suffix hits 278 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "2013", "counts": ["isometry 0; 4813 cycles 5767 central calls 53253 charge exclusions 0 corner exclusions 11 suffix hits 90 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "2022", "counts": ["isometry 0; 6069 cycles 76849 central calls 66016 charge exclusions 0 corner exclusions 899 suffix hits 1203 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "2031", "counts": ["isometry 3; 6735 cycles 561250 central calls 327455 charge exclusions 0 corner exclusions 20336 suffix hits 7163 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "2040", "counts": ["isometry 0; 5458 cycles 77803 central calls 84023 charge exclusions 0 corner exclusions 902 suffix hits 1229 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "2103", "counts": ["isometry 6; 1901 cycles 25940 central calls 47086 charge exclusions 0 corner exclusions 102 suffix hits 533 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "2112", "counts": ["isometry 6; 4354 cycles 240390 central calls 128359 charge exclusions 0 corner exclusions 2510 suffix hits 3511 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "2121", "counts": ["isometry 3; 5528 cycles 649352 central calls 177314 charge exclusions 0 corner exclusions 21826 suffix hits 8994 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "2202", "counts": ["isometry 2; 2424 cycles 93100 central calls 51537 charge exclusions 0 corner exclusions 1667 suffix hits 1930 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "3003", "counts": ["isometry 3; 997 cycles 2533 central calls 26089 charge exclusions 0 corner exclusions 9 suffix hits 40 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "3012", "counts": ["isometry 3; 3280 cycles 31879 central calls 88745 charge exclusions 0 corner exclusions 82 suffix hits 631 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "3021", "counts": ["isometry 3; 5823 cycles 542342 central calls 154570 charge exclusions 0 corner exclusions 20425 suffix hits 6900 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "3030", "counts": ["isometry 3; 7136 cycles 561647 central calls 221126 charge exclusions 0 corner exclusions 18497 suffix hits 7092 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "3102", "counts": ["isometry 2; 2186 cycles 14 central calls 50873 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "3111", "counts": ["isometry 2; 3526 cycles 155109 central calls 63975 charge exclusions 0 corner exclusions 2072 suffix hits 2351 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "4002", "counts": ["isometry 3; 398 cycles 2685 central calls 5992 charge exclusions 0 corner exclusions 9 suffix hits 47 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "4011", "counts": ["isometry 3; 874 cycles 11119 central calls 21381 charge exclusions 0 corner exclusions 23 suffix hits 218 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "4020", "counts": ["isometry 2; 2662 cycles 578421 central calls 39399 charge exclusions 0 corner exclusions 9869 suffix hits 8470 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "4101", "counts": ["isometry 2; 974 cycles 143513 central calls 16750 charge exclusions 0 corner exclusions 2257 suffix hits 2020 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "5001", "counts": ["isometry 3; 251 cycles 668 central calls 4357 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "5010", "counts": ["isometry 2; 52 cycles 822 central calls 518 charge exclusions 0 corner exclusions 0 suffix hits 4 repeated partial tilings"], "profile": "2233", "result": "physical center"}
+{"caps": "6000", "profile": "2233", "result": "sixteen-row arms"}
+{"caps": "0005", "profile": "2234", "result": "sixteen-row arms"}
+{"caps": "0014", "counts": ["isometry 4; 42 cycles 68 central calls 477 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "0023", "counts": ["isometry 3; 99 cycles 0 central calls 6608 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "0032", "counts": ["isometry 7; 77 cycles 0 central calls 965 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "0041", "counts": ["isometry 3; 52 cycles 0 central calls 387 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "0050", "profile": "2234", "result": "prefix filter"}
+{"caps": "0104", "counts": ["isometry 5; 382 cycles 223 central calls 8712 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "0113", "counts": ["isometry 3; 1506 cycles 19639 central calls 16838 charge exclusions 17 corner exclusions 142 suffix hits 364 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "0122", "counts": ["isometry 3; 4105 cycles 28152 central calls 27457 charge exclusions 41 corner exclusions 186 suffix hits 603 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "0131", "counts": ["isometry 3; 2347 cycles 8855 central calls 27406 charge exclusions 6 corner exclusions 0 suffix hits 273 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "0140", "counts": ["isometry 3; 123 cycles 1313 central calls 1775 charge exclusions 0 corner exclusions 0 suffix hits 56 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "0203", "counts": ["isometry 3; 11050 cycles 629903 central calls 102159 charge exclusions 289 corner exclusions 4721 suffix hits 10597 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "0212", "counts": ["isometry 3; 21038 cycles 892716 central calls 262300 charge exclusions 307 corner exclusions 7409 suffix hits 14886 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "0221", "counts": ["isometry 7; 11295 cycles 2585182 central calls 133426 charge exclusions 37 corner exclusions 65681 suffix hits 36346 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "0230", "counts": ["isometry 7; 834 cycles 30959 central calls 7290 charge exclusions 0 corner exclusions 431 suffix hits 364 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "0302", "counts": ["isometry 2; 12324 cycles 1765979 central calls 193004 charge exclusions 189 corner exclusions 32210 suffix hits 28849 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "0311", "counts": ["isometry 7; 8008 cycles 2639238 central calls 78727 charge exclusions 54 corner exclusions 69301 suffix hits 37428 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "0320", "counts": ["isometry 1; 961 cycles 95835 central calls 27359 charge exclusions 0 corner exclusions 651 suffix hits 1461 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "0401", "counts": ["isometry 7; 2315 cycles 1812642 central calls 24397 charge exclusions 15 corner exclusions 53535 suffix hits 26143 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "0410", "counts": ["isometry 1; 652 cycles 89374 central calls 14998 charge exclusions 0 corner exclusions 648 suffix hits 1376 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "0500", "counts": ["isometry 1; 27 cycles 0 central calls 54 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "1004", "counts": ["isometry 0; 345 cycles 1 central calls 816 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "1013", "counts": ["isometry 5; 619 cycles 310438 central calls 1097 charge exclusions 0 corner exclusions 3481 suffix hits 5980 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "1022", "counts": ["isometry 3; 303 cycles 80256 central calls 3035 charge exclusions 0 corner exclusions 1481 suffix hits 1342 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "1031", "counts": ["isometry 5; 154 cycles 317881 central calls 1288 charge exclusions 0 corner exclusions 3955 suffix hits 6134 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "1040", "profile": "2234", "result": "sixteen-row arms"}
+{"caps": "1103", "counts": ["isometry 3; 522 cycles 2554 central calls 8592 charge exclusions 10 corner exclusions 0 suffix hits 34 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "1112", "counts": ["isometry 3; 1148 cycles 92475 central calls 11134 charge exclusions 9 corner exclusions 1451 suffix hits 1498 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "1121", "counts": ["isometry 7; 1408 cycles 151417 central calls 19894 charge exclusions 3 corner exclusions 1704 suffix hits 2533 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "1130", "counts": ["isometry 3; 140 cycles 2619 central calls 877 charge exclusions 0 corner exclusions 0 suffix hits 82 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "1202", "counts": ["isometry 6; 5018 cycles 495524 central calls 44341 charge exclusions 49 corner exclusions 10856 suffix hits 6683 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "1211", "counts": ["isometry 7; 3443 cycles 2570760 central calls 35573 charge exclusions 12 corner exclusions 70265 suffix hits 35563 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "1220", "counts": ["isometry 7; 508 cycles 21320 central calls 4485 charge exclusions 0 corner exclusions 212 suffix hits 185 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "1301", "counts": ["isometry 7; 1672 cycles 1834031 central calls 15335 charge exclusions 8 corner exclusions 54623 suffix hits 26383 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "1310", "counts": ["isometry 7; 609 cycles 19012 central calls 4423 charge exclusions 0 corner exclusions 157 suffix hits 202 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "1400", "counts": ["isometry 7; 324 cycles 610 central calls 1319 charge exclusions 0 corner exclusions 2 suffix hits 0 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "2003", "counts": ["isometry 0; 3460 cycles 68584 central calls 35751 charge exclusions 0 corner exclusions 141 suffix hits 1407 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "2012", "counts": ["isometry 3; 7556 cycles 17049796 central calls 300238 charge exclusions 15 corner exclusions 570280 suffix hits 255109 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "2021", "counts": ["isometry 5; 11114 cycles 358024 central calls 140748 charge exclusions 117 corner exclusions 4257 suffix hits 6724 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "2030", "counts": ["isometry 0; 7149 cycles 89948 central calls 101956 charge exclusions 192 corner exclusions 141 suffix hits 1873 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "2102", "counts": ["isometry 6; 3711 cycles 18489041 central calls 113190 charge exclusions 18 corner exclusions 229872 suffix hits 308675 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "2111", "counts": ["isometry 3; 7561 cycles 18716337 central calls 274440 charge exclusions 3 corner exclusions 615171 suffix hits 281828 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "2120", "counts": ["isometry 7; 7800 cycles 1247128 central calls 216516 charge exclusions 73 corner exclusions 35712 suffix hits 17012 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "2201", "counts": ["isometry 2; 4319 cycles 5591657 central calls 102878 charge exclusions 4 corner exclusions 137522 suffix hits 88846 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "2210", "counts": ["isometry 7; 5630 cycles 1127160 central calls 136733 charge exclusions 4 corner exclusions 33851 suffix hits 14885 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "2300", "counts": ["isometry 7; 2942 cycles 159195 central calls 50056 charge exclusions 0 corner exclusions 2752 suffix hits 2683 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "3002", "counts": ["isometry 3; 2892 cycles 18299559 central calls 63009 charge exclusions 0 corner exclusions 628273 suffix hits 273426 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "3011", "counts": ["isometry 3; 6358 cycles 19209306 central calls 169380 charge exclusions 0 corner exclusions 650648 suffix hits 286112 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "3020", "counts": ["isometry 5; 7732 cycles 339031 central calls 248186 charge exclusions 120 corner exclusions 12980 suffix hits 4818 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "3101", "counts": ["isometry 2; 3306 cycles 5921021 central calls 70019 charge exclusions 0 corner exclusions 155002 suffix hits 92110 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "3110", "counts": ["isometry 7; 4809 cycles 1849256 central calls 76274 charge exclusions 0 corner exclusions 51816 suffix hits 26939 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "3200", "counts": ["isometry 7; 3369 cycles 822063 central calls 41879 charge exclusions 0 corner exclusions 17157 suffix hits 13668 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "4001", "counts": ["isometry 3; 1180 cycles 18426655 central calls 31044 charge exclusions 0 corner exclusions 632210 suffix hits 275495 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "4010", "counts": ["isometry 3; 1769 cycles 19166071 central calls 84389 charge exclusions 0 corner exclusions 652040 suffix hits 285873 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "4100", "counts": ["isometry 7; 1413 cycles 837445 central calls 17057 charge exclusions 0 corner exclusions 18832 suffix hits 13909 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "5000", "counts": ["isometry 3; 709 cycles 18425716 central calls 20237 charge exclusions 0 corner exclusions 630024 suffix hits 274714 repeated partial tilings"], "profile": "2234", "result": "physical center"}
+{"caps": "0004", "counts": ["0 physical corner triples, 591 boundary cycles, 0 cover nodes"], "profile": "2235", "result": "projected center"}
+{"caps": "0013", "counts": ["0 physical corner triples, 1586 boundary cycles, 501 cover nodes"], "profile": "2235", "result": "projected center"}
+{"caps": "0022", "counts": ["0 physical corner triples, 5019 boundary cycles, 4266 cover nodes"], "profile": "2235", "result": "projected center"}
+{"caps": "0031", "counts": ["0 physical corner triples, 715 boundary cycles, 16623 cover nodes"], "profile": "2235", "result": "projected center"}
+{"caps": "0040", "profile": "2235", "result": "prefix filter"}
+{"caps": "0103", "counts": ["0 physical corner triples, 13189 boundary cycles, 9591 cover nodes"], "profile": "2235", "result": "projected center"}
+{"caps": "0112", "counts": ["0 physical corner triples, 57737 boundary cycles, 161014 cover nodes"], "profile": "2235", "result": "projected center"}
+{"caps": "0121", "counts": ["0 physical corner triples, 26613 boundary cycles, 326492 cover nodes"], "profile": "2235", "result": "projected center"}
+{"caps": "0130", "counts": ["0 physical corner triples, 2485 boundary cycles, 9011 cover nodes"], "profile": "2235", "result": "projected center"}
+{"caps": "0202", "counts": ["0 physical corner triples, 316224 boundary cycles, 163622 cover nodes"], "profile": "2235", "result": "projected center"}
+{"caps": "0211", "counts": ["0 physical corner triples, 286116 boundary cycles, 1095133 cover nodes"], "profile": "2235", "result": "projected center"}
+{"caps": "0220", "counts": ["0 physical corner triples, 54005 boundary cycles, 880041 cover nodes"], "profile": "2235", "result": "projected center"}
+{"caps": "0301", "counts": ["0 physical corner triples, 552741 boundary cycles, 453197 cover nodes"], "profile": "2235", "result": "projected center"}
+{"caps": "0310", "counts": ["0 physical corner triples, 256715 boundary cycles, 296377 cover nodes"], "profile": "2235", "result": "projected center"}
+{"caps": "0400", "counts": ["0 physical corner triples, 471931 boundary cycles, 19056 cover nodes"], "profile": "2235", "result": "projected center"}
+{"caps": "1003", "counts": ["0 physical corner triples, 11313 boundary cycles, 477 cover nodes"], "profile": "2235", "result": "projected center"}
+{"caps": "1012", "counts": ["0 physical corner triples, 18175 boundary cycles, 23846 cover nodes"], "profile": "2235", "result": "projected center"}
+{"caps": "1021", "counts": ["0 physical corner triples, 3879 boundary cycles, 344109 cover nodes"], "profile": "2235", "result": "projected center"}
+{"caps": "1030", "counts": ["0 physical corner triples, 683 boundary cycles, 27972 cover nodes"], "profile": "2235", "result": "projected center"}
+{"caps": "1102", "counts": ["0 physical corner triples, 77673 boundary cycles, 232557 cover nodes"], "profile": "2235", "result": "projected center"}
+{"caps": "1111", "counts": ["0 physical corner triples, 58605 boundary cycles, 575567 cover nodes"], "profile": "2235", "result": "projected center"}
+{"caps": "1120", "counts": ["0 physical corner triples, 26898 boundary cycles, 16390060 cover nodes"], "profile": "2235", "result": "projected center"}
+{"caps": "1201", "counts": ["0 physical corner triples, 294759 boundary cycles, 1329596 cover nodes"], "profile": "2235", "result": "projected center"}
+{"caps": "1210", "counts": ["0 physical corner triples, 230778 boundary cycles, 1288159 cover nodes"], "profile": "2235", "result": "projected center"}
+{"caps": "1300", "counts": ["0 physical corner triples, 440655 boundary cycles, 1536744 cover nodes"], "profile": "2235", "result": "projected center"}
+{"caps": "2002", "counts": ["0 physical corner triples, 126698 boundary cycles, 118301 cover nodes"], "profile": "2235", "result": "projected center"}
+{"caps": "2011", "clauses": 212277, "compressed_arms": [1], "counts": ["1 physical corner triples, 187690 boundary cycles, 238528 cover nodes"], "profile": "2235", "result": "physical remainder UNSAT", "sha256": "dbf00df666590a1012cb19a158302108a944154ea643ad57bc4e21c87c942783", "triples": 1, "variables": 13388}
+{"caps": "2020", "counts": ["0 physical corner triples, 126055 boundary cycles, 169214 cover nodes"], "profile": "2235", "result": "projected center"}
+{"caps": "2101", "counts": ["0 physical corner triples, 458087 boundary cycles, 1369726 cover nodes"], "profile": "2235", "result": "projected center"}
+{"caps": "2110", "counts": ["0 physical corner triples, 515955 boundary cycles, 2245921 cover nodes"], "profile": "2235", "result": "projected center"}
+{"caps": "2200", "counts": ["0 physical corner triples, 1224027 boundary cycles, 758537 cover nodes"], "profile": "2235", "result": "projected center"}
+{"caps": "3001", "counts": ["0 physical corner triples, 390754 boundary cycles, 202302 cover nodes"], "profile": "2235", "result": "projected center"}
+{"caps": "3010", "counts": ["0 physical corner triples, 450335 boundary cycles, 459983 cover nodes"], "profile": "2235", "result": "projected center"}
+{"caps": "3100", "counts": ["0 physical corner triples, 1177416 boundary cycles, 2212680 cover nodes"], "profile": "2235", "result": "projected center"}
+{"caps": "4000", "counts": ["0 physical corner triples, 549002 boundary cycles, 251862 cover nodes"], "profile": "2235", "result": "projected center"}
+{"caps": "0003", "counts": ["0 physical corner triples, 274 boundary cycles, 0 cover nodes"], "profile": "2236", "result": "projected center"}
+{"caps": "0012", "counts": ["0 physical corner triples, 959 boundary cycles, 501 cover nodes"], "profile": "2236", "result": "projected center"}
+{"caps": "0021", "counts": ["0 physical corner triples, 275 boundary cycles, 810 cover nodes"], "profile": "2236", "result": "projected center"}
+{"caps": "0030", "profile": "2236", "result": "prefix filter"}
+{"caps": "0102", "counts": ["0 physical corner triples, 8343 boundary cycles, 9110 cover nodes"], "profile": "2236", "result": "projected center"}
+{"caps": "0111", "counts": ["0 physical corner triples, 7949 boundary cycles, 25264 cover nodes"], "profile": "2236", "result": "projected center"}
+{"caps": "0120", "counts": ["0 physical corner triples, 1100 boundary cycles, 1202 cover nodes"], "profile": "2236", "result": "projected center"}
+{"caps": "0201", "counts": ["0 physical corner triples, 62612 boundary cycles, 128731 cover nodes"], "profile": "2236", "result": "projected center"}
+{"caps": "0210", "counts": ["0 physical corner triples, 19610 boundary cycles, 97461 cover nodes"], "profile": "2236", "result": "projected center"}
+{"caps": "0300", "counts": ["0 physical corner triples, 54946 boundary cycles, 11385 cover nodes"], "profile": "2236", "result": "projected center"}
+{"caps": "1002", "counts": ["0 physical corner triples, 4672 boundary cycles, 425 cover nodes"], "profile": "2236", "result": "projected center"}
+{"caps": "1011", "counts": ["0 physical corner triples, 1367 boundary cycles, 20218 cover nodes"], "profile": "2236", "result": "projected center"}
+{"caps": "1020", "counts": ["0 physical corner triples, 277 boundary cycles, 1016 cover nodes"], "profile": "2236", "result": "projected center"}
+{"caps": "1101", "counts": ["0 physical corner triples, 9841 boundary cycles, 58764 cover nodes"], "profile": "2236", "result": "projected center"}
+{"caps": "1110", "counts": ["0 physical corner triples, 8476 boundary cycles, 209153 cover nodes"], "profile": "2236", "result": "projected center"}
+{"caps": "1200", "counts": ["0 physical corner triples, 52193 boundary cycles, 71264 cover nodes"], "profile": "2236", "result": "projected center"}
+{"caps": "2001", "counts": ["0 physical corner triples, 42710 boundary cycles, 8659 cover nodes"], "profile": "2236", "result": "projected center"}
+{"caps": "2010", "counts": ["0 physical corner triples, 47545 boundary cycles, 10752 cover nodes"], "profile": "2236", "result": "projected center"}
+{"caps": "2100", "counts": ["0 physical corner triples, 115713 boundary cycles, 258426 cover nodes"], "profile": "2236", "result": "projected center"}
+{"caps": "3000", "counts": ["0 physical corner triples, 97098 boundary cycles, 20049 cover nodes"], "profile": "2236", "result": "projected center"}
+{"caps": "0002", "counts": ["0 physical corner triples, 172 boundary cycles, 0 cover nodes"], "profile": "2237", "result": "projected center"}
+{"caps": "0011", "profile": "2237", "result": "sixteen-row arms"}
+{"caps": "0020", "profile": "2237", "result": "prefix filter"}
+{"caps": "0101", "counts": ["0 physical corner triples, 880 boundary cycles, 347 cover nodes"], "profile": "2237", "result": "projected center"}
+{"caps": "0110", "counts": ["0 physical corner triples, 349 boundary cycles, 202 cover nodes"], "profile": "2237", "result": "projected center"}
+{"caps": "0200", "counts": ["0 physical corner triples, 4292 boundary cycles, 8363 cover nodes"], "profile": "2237", "result": "projected center"}
+{"caps": "1001", "counts": ["0 physical corner triples, 595 boundary cycles, 401 cover nodes"], "profile": "2237", "result": "projected center"}
+{"caps": "1010", "counts": ["0 physical corner triples, 57 boundary cycles, 0 cover nodes"], "profile": "2237", "result": "projected center"}
+{"caps": "1100", "counts": ["0 physical corner triples, 1133 boundary cycles, 15426 cover nodes"], "profile": "2237", "result": "projected center"}
+{"caps": "2000", "counts": ["0 physical corner triples, 10905 boundary cycles, 949 cover nodes"], "profile": "2237", "result": "projected center"}
+{"caps": "0001", "profile": "2238", "result": "sixteen-row arms"}
+{"caps": "0010", "profile": "2238", "result": "prefix filter"}
+{"caps": "0100", "counts": ["0 physical corner triples, 29 boundary cycles, 0 cover nodes"], "profile": "2238", "result": "projected center"}
+{"caps": "1000", "counts": ["0 physical corner triples, 16 boundary cycles, 0 cover nodes"], "profile": "2238", "result": "projected center"}
+{"caps": "0000", "prefix_sha256": "c791ddadcd25971fc0c429450656b71372b5377d19c9e3a0eb544dd96d856f41", "profile": "2239", "result": "empty profile"}
+{"caps": "0004", "counts": ["isometry 5; 93 cycles 1691 central calls 2096 charge exclusions 0 corner exclusions 36 suffix hits 54 repeated partial tilings"], "profile": "2244", "result": "physical center"}
+{"caps": "0013", "counts": ["isometry 3; 843 cycles 124694 central calls 12234 charge exclusions 1 corner exclusions 2198 suffix hits 1661 repeated partial tilings"], "profile": "2244", "result": "physical center"}
+{"caps": "0022", "counts": ["isometry 3; 1117 cycles 126699 central calls 6495 charge exclusions 0 corner exclusions 2198 suffix hits 1696 repeated partial tilings"], "profile": "2244", "result": "physical center"}
+{"caps": "0031", "counts": ["isometry 3; 481 cycles 105957 central calls 2585 charge exclusions 0 corner exclusions 1673 suffix hits 1490 repeated partial tilings"], "profile": "2244", "result": "physical center"}
+{"caps": "0040", "profile": "2244", "result": "prefix filter"}
+{"caps": "0103", "counts": ["isometry 3; 5736 cycles 411187 central calls 44620 charge exclusions 256 corner exclusions 6646 suffix hits 7354 repeated partial tilings"], "profile": "2244", "result": "physical center"}
+{"caps": "0112", "counts": ["isometry 3; 11096 cycles 742748 central calls 100502 charge exclusions 406 corner exclusions 10498 suffix hits 13576 repeated partial tilings"], "profile": "2244", "result": "physical center"}
+{"caps": "0121", "counts": ["isometry 3; 7190 cycles 547869 central calls 67317 charge exclusions 126 corner exclusions 6166 suffix hits 10453 repeated partial tilings"], "profile": "2244", "result": "physical center"}
+{"caps": "0202", "counts": ["isometry 2; 16422 cycles 553824 central calls 292993 charge exclusions 1216 corner exclusions 11579 suffix hits 7402 repeated partial tilings"], "profile": "2244", "result": "physical center"}
+{"caps": "1003", "counts": ["isometry 3; 463 cycles 32 central calls 3074 charge exclusions 3 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2244", "result": "physical center"}
+{"caps": "1012", "counts": ["isometry 3; 562 cycles 129433 central calls 3247 charge exclusions 1 corner exclusions 2228 suffix hits 1693 repeated partial tilings"], "profile": "2244", "result": "physical center"}
+{"caps": "1021", "counts": ["isometry 3; 458 cycles 129214 central calls 5450 charge exclusions 0 corner exclusions 2087 suffix hits 1899 repeated partial tilings"], "profile": "2244", "result": "physical center"}
+{"caps": "1030", "profile": "2244", "result": "sixteen-row arms"}
+{"caps": "1102", "counts": ["isometry 3; 2549 cycles 417166 central calls 17893 charge exclusions 47 corner exclusions 6604 suffix hits 7429 repeated partial tilings"], "profile": "2244", "result": "physical center"}
+{"caps": "1111", "counts": ["isometry 3; 2484 cycles 581061 central calls 26378 charge exclusions 40 corner exclusions 6968 suffix hits 10853 repeated partial tilings"], "profile": "2244", "result": "physical center"}
+{"caps": "2002", "counts": ["isometry 3; 4206 cycles 950819 central calls 104747 charge exclusions 5 corner exclusions 18697 suffix hits 14767 repeated partial tilings"], "profile": "2244", "result": "physical center"}
+{"caps": "2011", "counts": ["isometry 3; 9020 cycles 1084636 central calls 233008 charge exclusions 152 corner exclusions 20836 suffix hits 16556 repeated partial tilings"], "profile": "2244", "result": "physical center"}
+{"caps": "2020", "counts": ["isometry 0; 9108 cycles 62529 central calls 93613 charge exclusions 582 corner exclusions 231 suffix hits 1031 repeated partial tilings"], "profile": "2244", "result": "physical center"}
+{"caps": "2101", "counts": ["isometry 2; 5440 cycles 1774245 central calls 163848 charge exclusions 54 corner exclusions 37968 suffix hits 24469 repeated partial tilings"], "profile": "2244", "result": "physical center"}
+{"caps": "3001", "counts": ["isometry 3; 3909 cycles 1016754 central calls 81537 charge exclusions 1 corner exclusions 21864 suffix hits 15807 repeated partial tilings"], "profile": "2244", "result": "physical center"}
+{"caps": "3010", "counts": ["isometry 3; 6674 cycles 1011267 central calls 198256 charge exclusions 54 corner exclusions 21611 suffix hits 15623 repeated partial tilings"], "profile": "2244", "result": "physical center"}
+{"caps": "4000", "counts": ["isometry 3; 1036 cycles 999700 central calls 38574 charge exclusions 0 corner exclusions 21607 suffix hits 15483 repeated partial tilings"], "profile": "2244", "result": "physical center"}
+{"caps": "0003", "counts": ["0 physical corner triples, 8192 boundary cycles, 3891 cover nodes"], "profile": "2245", "result": "projected center"}
+{"caps": "0012", "counts": ["0 physical corner triples, 36002 boundary cycles, 62513 cover nodes"], "profile": "2245", "result": "projected center"}
+{"caps": "0021", "counts": ["0 physical corner triples, 9377 boundary cycles, 181153 cover nodes"], "profile": "2245", "result": "projected center"}
+{"caps": "0030", "profile": "2245", "result": "prefix filter"}
+{"caps": "0102", "counts": ["0 physical corner triples, 319550 boundary cycles, 97665 cover nodes"], "profile": "2245", "result": "projected center"}
+{"caps": "0111", "counts": ["0 physical corner triples, 272177 boundary cycles, 517860 cover nodes"], "profile": "2245", "result": "projected center"}
+{"caps": "0120", "counts": ["0 physical corner triples, 41093 boundary cycles, 880041 cover nodes"], "profile": "2245", "result": "projected center"}
+{"caps": "0201", "counts": ["0 physical corner triples, 951505 boundary cycles, 500003 cover nodes"], "profile": "2245", "result": "projected center"}
+{"caps": "0210", "counts": ["0 physical corner triples, 342569 boundary cycles, 478410 cover nodes"], "profile": "2245", "result": "projected center"}
+{"caps": "0300", "counts": ["0 physical corner triples, 894728 boundary cycles, 19225 cover nodes"], "profile": "2245", "result": "projected center"}
+{"caps": "1002", "counts": ["0 physical corner triples, 72820 boundary cycles, 135217 cover nodes"], "profile": "2245", "result": "projected center"}
+{"caps": "1011", "counts": ["0 physical corner triples, 27036 boundary cycles, 230315 cover nodes"], "profile": "2245", "result": "projected center"}
+{"caps": "1020", "counts": ["0 physical corner triples, 6555 boundary cycles, 712083 cover nodes"], "profile": "2245", "result": "projected center"}
+{"caps": "1101", "counts": ["0 physical corner triples, 282709 boundary cycles, 784134 cover nodes"], "profile": "2245", "result": "projected center"}
+{"caps": "1110", "counts": ["0 physical corner triples, 244598 boundary cycles, 882582 cover nodes"], "profile": "2245", "result": "projected center"}
+{"caps": "1200", "counts": ["0 physical corner triples, 790131 boundary cycles, 1588693 cover nodes"], "profile": "2245", "result": "projected center"}
+{"caps": "2001", "counts": ["0 physical corner triples, 543795 boundary cycles, 122367 cover nodes"], "profile": "2245", "result": "projected center"}
+{"caps": "2010", "counts": ["0 physical corner triples, 647046 boundary cycles, 817479 cover nodes"], "profile": "2245", "result": "projected center"}
+{"caps": "2100", "counts": ["0 physical corner triples, 1976229 boundary cycles, 382091 cover nodes"], "profile": "2245", "result": "projected center"}
+{"caps": "3000", "counts": ["0 physical corner triples, 1379265 boundary cycles, 255541 cover nodes"], "profile": "2245", "result": "projected center"}
+{"caps": "0002", "counts": ["0 physical corner triples, 5134 boundary cycles, 3660 cover nodes"], "profile": "2246", "result": "projected center"}
+{"caps": "0011", "counts": ["0 physical corner triples, 2778 boundary cycles, 17305 cover nodes"], "profile": "2246", "result": "projected center"}
+{"caps": "0020", "profile": "2246", "result": "prefix filter"}
+{"caps": "0101", "counts": ["0 physical corner triples, 52824 boundary cycles, 76233 cover nodes"], "profile": "2246", "result": "projected center"}
+{"caps": "0110", "counts": ["0 physical corner triples, 16124 boundary cycles, 97302 cover nodes"], "profile": "2246", "result": "projected center"}
+{"caps": "0200", "counts": ["0 physical corner triples, 75109 boundary cycles, 27518 cover nodes"], "profile": "2246", "result": "projected center"}
+{"caps": "1001", "counts": ["0 physical corner triples, 5930 boundary cycles, 38813 cover nodes"], "profile": "2246", "result": "projected center"}
+{"caps": "1010", "counts": ["0 physical corner triples, 1948 boundary cycles, 45783 cover nodes"], "profile": "2246", "result": "projected center"}
+{"caps": "1100", "counts": ["0 physical corner triples, 51313 boundary cycles, 26493 cover nodes"], "profile": "2246", "result": "projected center"}
+{"caps": "2000", "counts": ["0 physical corner triples, 139468 boundary cycles, 22380 cover nodes"], "profile": "2246", "result": "projected center"}
+{"caps": "0001", "counts": ["0 physical corner triples, 302 boundary cycles, 0 cover nodes"], "profile": "2247", "result": "projected center"}
+{"caps": "0010", "profile": "2247", "result": "prefix filter"}
+{"caps": "0100", "counts": ["0 physical corner triples, 3290 boundary cycles, 249 cover nodes"], "profile": "2247", "result": "projected center"}
+{"caps": "1000", "counts": ["0 physical corner triples, 338 boundary cycles, 1337 cover nodes"], "profile": "2247", "result": "projected center"}
+{"caps": "0000", "prefix_sha256": "f7b567c59239fca60924d8bbf5dbbb3a0fcc2d45047ca06ab6748a336e1be2e9", "profile": "2248", "result": "empty profile"}
+{"caps": "0002", "counts": ["0 physical corner triples, 80884 boundary cycles, 46079 cover nodes"], "profile": "2255", "result": "projected center"}
+{"caps": "0011", "counts": ["0 physical corner triples, 5967 boundary cycles, 8549 cover nodes"], "profile": "2255", "result": "projected center"}
+{"caps": "0020", "profile": "2255", "result": "prefix filter"}
+{"caps": "0101", "counts": ["0 physical corner triples, 83070 boundary cycles, 221296 cover nodes"], "profile": "2255", "result": "projected center"}
+{"caps": "1001", "counts": ["0 physical corner triples, 68217 boundary cycles, 571459 cover nodes"], "profile": "2255", "result": "projected center"}
+{"caps": "1010", "counts": ["0 physical corner triples, 10132 boundary cycles, 33807 cover nodes"], "profile": "2255", "result": "projected center"}
+{"caps": "2000", "counts": ["0 physical corner triples, 437292 boundary cycles, 524455 cover nodes"], "profile": "2255", "result": "projected center"}
+{"caps": "0001", "counts": ["0 physical corner triples, 5967 boundary cycles, 8549 cover nodes"], "profile": "2256", "result": "projected center"}
+{"caps": "0010", "profile": "2256", "result": "prefix filter"}
+{"caps": "0100", "counts": ["0 physical corner triples, 5967 boundary cycles, 8549 cover nodes"], "profile": "2256", "result": "projected center"}
+{"caps": "1000", "counts": ["0 physical corner triples, 10132 boundary cycles, 33807 cover nodes"], "profile": "2256", "result": "projected center"}
+{"caps": "0000", "prefix_sha256": "af144ead879a02601e13bf20f9accd03a74d506138d5f891406a011e3bf8867b", "profile": "2257", "result": "empty profile"}
+{"caps": "0000", "prefix_sha256": "525391b5012e370ffbf41c2d8adeaaa74d186360917e2e418c4eee7754ba28cc", "profile": "2266", "result": "empty profile"}
+{"caps": "0006", "profile": "2323", "result": "sixteen-row arms"}
+{"caps": "0015", "counts": ["isometry 2; 7 cycles 0 central calls 212 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2323", "result": "physical center"}
+{"caps": "0024", "counts": ["isometry 4; 40 cycles 0 central calls 389 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2323", "result": "physical center"}
+{"caps": "0033", "counts": ["isometry 2; 100 cycles 0 central calls 1244 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2323", "result": "physical center"}
+{"caps": "0105", "counts": ["isometry 3; 71 cycles 18 central calls 900 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2323", "result": "physical center"}
+{"caps": "0114", "counts": ["isometry 6; 412 cycles 3247 central calls 2240 charge exclusions 0 corner exclusions 0 suffix hits 33 repeated partial tilings"], "profile": "2323", "result": "physical center"}
+{"caps": "0123", "counts": ["isometry 0; 1827 cycles 3725 central calls 24649 charge exclusions 0 corner exclusions 0 suffix hits 107 repeated partial tilings"], "profile": "2323", "result": "physical center"}
+{"caps": "0132", "counts": ["isometry 5; 2116 cycles 9761 central calls 53861 charge exclusions 0 corner exclusions 49 suffix hits 59 repeated partial tilings"], "profile": "2323", "result": "physical center"}
+{"caps": "0141", "counts": ["isometry 5; 579 cycles 237 central calls 10540 charge exclusions 0 corner exclusions 0 suffix hits 3 repeated partial tilings"], "profile": "2323", "result": "physical center"}
+{"caps": "0150", "counts": ["isometry 5; 110 cycles 0 central calls 193 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2323", "result": "physical center"}
+{"caps": "0204", "counts": ["isometry 0; 3688 cycles 366458 central calls 60154 charge exclusions 0 corner exclusions 9644 suffix hits 6198 repeated partial tilings"], "profile": "2323", "result": "physical center"}
+{"caps": "0213", "counts": ["isometry 0; 5287 cycles 392034 central calls 114277 charge exclusions 0 corner exclusions 10010 suffix hits 6721 repeated partial tilings"], "profile": "2323", "result": "physical center"}
+{"caps": "0222", "counts": ["isometry 0; 5666 cycles 173563 central calls 190035 charge exclusions 0 corner exclusions 3098 suffix hits 2544 repeated partial tilings"], "profile": "2323", "result": "physical center"}
+{"caps": "0231", "counts": ["isometry 4; 1314 cycles 609 central calls 23434 charge exclusions 0 corner exclusions 0 suffix hits 6 repeated partial tilings"], "profile": "2323", "result": "physical center"}
+{"caps": "0240", "counts": ["isometry 5; 96 cycles 0 central calls 650 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2323", "result": "physical center"}
+{"caps": "0303", "counts": ["isometry 0; 6873 cycles 425297 central calls 256178 charge exclusions 0 corner exclusions 10251 suffix hits 7345 repeated partial tilings"], "profile": "2323", "result": "physical center"}
+{"caps": "0312", "counts": ["isometry 4; 5034 cycles 37842 central calls 113909 charge exclusions 0 corner exclusions 197 suffix hits 680 repeated partial tilings"], "profile": "2323", "result": "physical center"}
+{"caps": "0321", "counts": ["isometry 1; 1205 cycles 17955 central calls 41679 charge exclusions 0 corner exclusions 7 suffix hits 226 repeated partial tilings"], "profile": "2323", "result": "physical center"}
+{"caps": "0330", "counts": ["isometry 1; 326 cycles 0 central calls 21092 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2323", "result": "physical center"}
+{"caps": "0411", "counts": ["isometry 4; 413 cycles 2835 central calls 20832 charge exclusions 0 corner exclusions 40 suffix hits 70 repeated partial tilings"], "profile": "2323", "result": "physical center"}
+{"caps": "1113", "counts": ["isometry 2; 2312 cycles 21721 central calls 72800 charge exclusions 0 corner exclusions 140 suffix hits 441 repeated partial tilings"], "profile": "2323", "result": "physical center"}
+{"caps": "1122", "counts": ["isometry 2; 5238 cycles 41117 central calls 48688 charge exclusions 0 corner exclusions 505 suffix hits 541 repeated partial tilings"], "profile": "2323", "result": "physical center"}
+{"caps": "1212", "counts": ["isometry 0; 4810 cycles 226505 central calls 160295 charge exclusions 0 corner exclusions 3433 suffix hits 3356 repeated partial tilings"], "profile": "2323", "result": "physical center"}
+{"caps": "1221", "counts": ["isometry 1; 2598 cycles 15460 central calls 24010 charge exclusions 0 corner exclusions 28 suffix hits 195 repeated partial tilings"], "profile": "2323", "result": "physical center"}
+{"caps": "0005", "profile": "2324", "result": "sixteen-row arms"}
+{"caps": "0014", "counts": ["isometry 4; 52 cycles 0 central calls 387 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2324", "result": "physical center"}
+{"caps": "0023", "counts": ["isometry 2; 80 cycles 0 central calls 1156 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2324", "result": "physical center"}
+{"caps": "0104", "counts": ["isometry 3; 351 cycles 1235 central calls 2169 charge exclusions 0 corner exclusions 0 suffix hits 11 repeated partial tilings"], "profile": "2324", "result": "physical center"}
+{"caps": "0113", "counts": ["isometry 0; 1880 cycles 4138 central calls 22470 charge exclusions 0 corner exclusions 0 suffix hits 107 repeated partial tilings"], "profile": "2324", "result": "physical center"}
+{"caps": "0122", "counts": ["isometry 5; 3274 cycles 12352 central calls 58416 charge exclusions 20 corner exclusions 50 suffix hits 88 repeated partial tilings"], "profile": "2324", "result": "physical center"}
+{"caps": "0131", "counts": ["isometry 5; 1861 cycles 2828 central calls 36085 charge exclusions 6 corner exclusions 1 suffix hits 32 repeated partial tilings"], "profile": "2324", "result": "physical center"}
+{"caps": "0140", "counts": ["isometry 5; 554 cycles 1750 central calls 1045 charge exclusions 0 corner exclusions 1 suffix hits 25 repeated partial tilings"], "profile": "2324", "result": "physical center"}
+{"caps": "0203", "counts": ["isometry 0; 4769 cycles 23067 central calls 109331 charge exclusions 43 corner exclusions 26 suffix hits 437 repeated partial tilings"], "profile": "2324", "result": "physical center"}
+{"caps": "0212", "counts": ["isometry 0; 6697 cycles 34006 central calls 226233 charge exclusions 75 corner exclusions 73 suffix hits 574 repeated partial tilings"], "profile": "2324", "result": "physical center"}
+{"caps": "0221", "counts": ["isometry 0; 3637 cycles 19945 central calls 113900 charge exclusions 29 corner exclusions 82 suffix hits 246 repeated partial tilings"], "profile": "2324", "result": "physical center"}
+{"caps": "0230", "counts": ["isometry 1; 569 cycles 3768 central calls 13263 charge exclusions 0 corner exclusions 0 suffix hits 45 repeated partial tilings"], "profile": "2324", "result": "physical center"}
+{"caps": "0302", "counts": ["isometry 2; 5511 cycles 90318 central calls 103034 charge exclusions 67 corner exclusions 1798 suffix hits 1437 repeated partial tilings"], "profile": "2324", "result": "physical center"}
+{"caps": "0311", "counts": ["isometry 4; 3739 cycles 37571 central calls 84718 charge exclusions 3 corner exclusions 145 suffix hits 550 repeated partial tilings"], "profile": "2324", "result": "physical center"}
+{"caps": "0320", "counts": ["isometry 1; 1039 cycles 17208 central calls 41494 charge exclusions 0 corner exclusions 119 suffix hits 244 repeated partial tilings"], "profile": "2324", "result": "physical center"}
+{"caps": "0401", "counts": ["isometry 2; 1231 cycles 85867 central calls 31014 charge exclusions 0 corner exclusions 1527 suffix hits 1417 repeated partial tilings"], "profile": "2324", "result": "physical center"}
+{"caps": "0410", "counts": ["isometry 2; 793 cycles 14249 central calls 4328 charge exclusions 0 corner exclusions 119 suffix hits 316 repeated partial tilings"], "profile": "2324", "result": "physical center"}
+{"caps": "0500", "counts": ["isometry 4; 62 cycles 0 central calls 96 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2324", "result": "physical center"}
+{"caps": "1103", "counts": ["isometry 6; 1982 cycles 13984 central calls 46617 charge exclusions 0 corner exclusions 70 suffix hits 210 repeated partial tilings"], "profile": "2324", "result": "physical center"}
+{"caps": "1112", "counts": ["isometry 2; 6488 cycles 36027 central calls 164440 charge exclusions 2 corner exclusions 125 suffix hits 561 repeated partial tilings"], "profile": "2324", "result": "physical center"}
+{"caps": "1202", "counts": ["isometry 2; 5742 cycles 96191 central calls 167330 charge exclusions 22 corner exclusions 1168 suffix hits 1603 repeated partial tilings"], "profile": "2324", "result": "physical center"}
+{"caps": "1211", "counts": ["isometry 2; 5897 cycles 96802 central calls 92288 charge exclusions 2 corner exclusions 1295 suffix hits 1685 repeated partial tilings"], "profile": "2324", "result": "physical center"}
+{"caps": "1220", "counts": ["isometry 1; 2909 cycles 47172 central calls 61502 charge exclusions 8 corner exclusions 255 suffix hits 906 repeated partial tilings"], "profile": "2324", "result": "physical center"}
+{"caps": "1301", "counts": ["isometry 2; 2985 cycles 150972 central calls 74613 charge exclusions 0 corner exclusions 2654 suffix hits 2441 repeated partial tilings"], "profile": "2324", "result": "physical center"}
+{"caps": "1310", "counts": ["isometry 7; 2431 cycles 13276 central calls 31086 charge exclusions 0 corner exclusions 41 suffix hits 169 repeated partial tilings"], "profile": "2324", "result": "physical center"}
+{"caps": "1400", "counts": ["isometry 2; 798 cycles 14681 central calls 1307 charge exclusions 0 corner exclusions 98 suffix hits 312 repeated partial tilings"], "profile": "2324", "result": "physical center"}
+{"caps": "2201", "counts": ["isometry 2; 3843 cycles 83588 central calls 67867 charge exclusions 0 corner exclusions 1087 suffix hits 1405 repeated partial tilings"], "profile": "2324", "result": "physical center"}
+{"caps": "2300", "counts": ["isometry 7; 2117 cycles 5097 central calls 3922 charge exclusions 0 corner exclusions 10 suffix hits 82 repeated partial tilings"], "profile": "2324", "result": "physical center"}
+{"caps": "0004", "profile": "2325", "result": "sixteen-row arms"}
+{"caps": "0013", "counts": ["0 physical corner triples, 715 boundary cycles, 16623 cover nodes"], "profile": "2325", "result": "projected center"}
+{"caps": "0022", "counts": ["0 physical corner triples, 3244 boundary cycles, 19761 cover nodes"], "profile": "2325", "result": "projected center"}
+{"caps": "0103", "counts": ["0 physical corner triples, 14986 boundary cycles, 1039575 cover nodes"], "profile": "2325", "result": "projected center"}
+{"caps": "0112", "counts": ["0 physical corner triples, 37544 boundary cycles, 925804 cover nodes"], "profile": "2325", "result": "projected center"}
+{"caps": "0121", "counts": ["0 physical corner triples, 36135 boundary cycles, 1277065 cover nodes"], "profile": "2325", "result": "projected center"}
+{"caps": "0130", "counts": ["0 physical corner triples, 15747 boundary cycles, 437492 cover nodes"], "profile": "2325", "result": "projected center"}
+{"caps": "0202", "counts": ["0 physical corner triples, 173372 boundary cycles, 935969 cover nodes"], "profile": "2325", "result": "projected center"}
+{"caps": "0211", "counts": ["0 physical corner triples, 167541 boundary cycles, 1085501 cover nodes"], "profile": "2325", "result": "projected center"}
+{"caps": "0220", "counts": ["0 physical corner triples, 81099 boundary cycles, 393294 cover nodes"], "profile": "2325", "result": "projected center"}
+{"caps": "0301", "counts": ["0 physical corner triples, 304449 boundary cycles, 858582 cover nodes"], "profile": "2325", "result": "projected center"}
+{"caps": "0310", "counts": ["0 physical corner triples, 214733 boundary cycles, 2059990 cover nodes"], "profile": "2325", "result": "projected center"}
+{"caps": "0400", "counts": ["0 physical corner triples, 289768 boundary cycles, 158550 cover nodes"], "profile": "2325", "result": "projected center"}
+{"caps": "1102", "counts": ["0 physical corner triples, 129604 boundary cycles, 4730555 cover nodes"], "profile": "2325", "result": "projected center"}
+{"caps": "1111", "counts": ["0 physical corner triples, 195732 boundary cycles, 5646550 cover nodes"], "profile": "2325", "result": "projected center"}
+{"caps": "1201", "counts": ["0 physical corner triples, 545205 boundary cycles, 5693503 cover nodes"], "profile": "2325", "result": "projected center"}
+{"caps": "1210", "counts": ["0 physical corner triples, 546087 boundary cycles, 5574814 cover nodes"], "profile": "2325", "result": "projected center"}
+{"caps": "1300", "counts": ["0 physical corner triples, 1182301 boundary cycles, 948864 cover nodes"], "profile": "2325", "result": "projected center"}
+{"caps": "2200", "counts": ["0 physical corner triples, 1521558 boundary cycles, 1224579 cover nodes"], "profile": "2325", "result": "projected center"}
+{"caps": "0003", "profile": "2326", "result": "sixteen-row arms"}
+{"caps": "0012", "counts": ["0 physical corner triples, 275 boundary cycles, 810 cover nodes"], "profile": "2326", "result": "projected center"}
+{"caps": "0102", "counts": ["0 physical corner triples, 8652 boundary cycles, 116463 cover nodes"], "profile": "2326", "result": "projected center"}
+{"caps": "0111", "counts": ["0 physical corner triples, 8936 boundary cycles, 130293 cover nodes"], "profile": "2326", "result": "projected center"}
+{"caps": "0120", "counts": ["0 physical corner triples, 6956 boundary cycles, 58074 cover nodes"], "profile": "2326", "result": "projected center"}
+{"caps": "0201", "counts": ["0 physical corner triples, 43020 boundary cycles, 27969 cover nodes"], "profile": "2326", "result": "projected center"}
+{"caps": "0210", "counts": ["0 physical corner triples, 27624 boundary cycles, 12956 cover nodes"], "profile": "2326", "result": "projected center"}
+{"caps": "0300", "counts": ["0 physical corner triples, 48557 boundary cycles, 33200 cover nodes"], "profile": "2326", "result": "projected center"}
+{"caps": "1101", "counts": ["0 physical corner triples, 47995 boundary cycles, 363382 cover nodes"], "profile": "2326", "result": "projected center"}
+{"caps": "1200", "counts": ["0 physical corner triples, 143902 boundary cycles, 128277 cover nodes"], "profile": "2326", "result": "projected center"}
+{"caps": "0002", "profile": "2327", "result": "sixteen-row arms"}
+{"caps": "0011", "profile": "2327", "result": "sixteen-row arms"}
+{"caps": "0101", "counts": ["0 physical corner triples, 1919 boundary cycles, 5585 cover nodes"], "profile": "2327", "result": "projected center"}
+{"caps": "0110", "counts": ["0 physical corner triples, 1733 boundary cycles, 6201 cover nodes"], "profile": "2327", "result": "projected center"}
+{"caps": "0200", "counts": ["0 physical corner triples, 6371 boundary cycles, 767 cover nodes"], "profile": "2327", "result": "projected center"}
+{"caps": "1100", "counts": ["0 physical corner triples, 9828 boundary cycles, 5523 cover nodes"], "profile": "2327", "result": "projected center"}
+{"caps": "0001", "profile": "2328", "result": "sixteen-row arms"}
+{"caps": "0100", "counts": ["0 physical corner triples, 157 boundary cycles, 13 cover nodes"], "profile": "2328", "result": "projected center"}
+{"caps": "0000", "profile": "2329", "result": "sixteen-row arms"}
+{"caps": "0005", "counts": ["isometry 0; 351 cycles 682 central calls 2488 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2333", "result": "physical center"}
+{"caps": "0014", "counts": ["isometry 5; 1485 cycles 7262 central calls 31337 charge exclusions 0 corner exclusions 64 suffix hits 93 repeated partial tilings"], "profile": "2333", "result": "physical center"}
+{"caps": "0023", "counts": ["isometry 0; 1740 cycles 11171 central calls 61656 charge exclusions 0 corner exclusions 11 suffix hits 167 repeated partial tilings"], "profile": "2333", "result": "physical center"}
+{"caps": "0032", "counts": ["isometry 5; 2401 cycles 23613 central calls 74513 charge exclusions 0 corner exclusions 47 suffix hits 327 repeated partial tilings"], "profile": "2333", "result": "physical center"}
+{"caps": "0041", "counts": ["isometry 1; 990 cycles 247 central calls 13070 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2333", "result": "physical center"}
+{"caps": "0050", "counts": ["isometry 7; 77 cycles 0 central calls 188 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2333", "result": "physical center"}
+{"caps": "0104", "counts": ["isometry 0; 1814 cycles 35560 central calls 41130 charge exclusions 13 corner exclusions 37 suffix hits 713 repeated partial tilings"], "profile": "2333", "result": "physical center"}
+{"caps": "0113", "counts": ["isometry 0; 7224 cycles 96581 central calls 233921 charge exclusions 12 corner exclusions 277 suffix hits 1772 repeated partial tilings"], "profile": "2333", "result": "physical center"}
+{"caps": "0122", "counts": ["isometry 0; 12610 cycles 118228 central calls 495399 charge exclusions 46 corner exclusions 281 suffix hits 2210 repeated partial tilings"], "profile": "2333", "result": "physical center"}
+{"caps": "0131", "counts": ["isometry 0; 5180 cycles 30445 central calls 121115 charge exclusions 4 corner exclusions 212 suffix hits 599 repeated partial tilings"], "profile": "2333", "result": "physical center"}
+{"caps": "0140", "counts": ["isometry 1; 639 cycles 392 central calls 5608 charge exclusions 0 corner exclusions 0 suffix hits 5 repeated partial tilings"], "profile": "2333", "result": "physical center"}
+{"caps": "0203", "counts": ["isometry 0; 7643 cycles 104946 central calls 233321 charge exclusions 364 corner exclusions 1734 suffix hits 1683 repeated partial tilings"], "profile": "2333", "result": "physical center"}
+{"caps": "0212", "counts": ["isometry 4; 14639 cycles 23106 central calls 310756 charge exclusions 257 corner exclusions 154 suffix hits 320 repeated partial tilings"], "profile": "2333", "result": "physical center"}
+{"caps": "0221", "counts": ["isometry 4; 5907 cycles 7346 central calls 148395 charge exclusions 26 corner exclusions 36 suffix hits 150 repeated partial tilings"], "profile": "2333", "result": "physical center"}
+{"caps": "0230", "counts": ["isometry 1; 1194 cycles 7047 central calls 73615 charge exclusions 0 corner exclusions 36 suffix hits 155 repeated partial tilings"], "profile": "2333", "result": "physical center"}
+{"caps": "0302", "counts": ["isometry 2; 8736 cycles 286607 central calls 103783 charge exclusions 480 corner exclusions 7502 suffix hits 3185 repeated partial tilings"], "profile": "2333", "result": "physical center"}
+{"caps": "0311", "counts": ["isometry 4; 2671 cycles 1681 central calls 86174 charge exclusions 14 corner exclusions 0 suffix hits 14 repeated partial tilings"], "profile": "2333", "result": "physical center"}
+{"caps": "0401", "counts": ["isometry 4; 1122 cycles 1340 central calls 13693 charge exclusions 3 corner exclusions 0 suffix hits 10 repeated partial tilings"], "profile": "2333", "result": "physical center"}
+{"caps": "1004", "counts": ["isometry 0; 1794 cycles 167323 central calls 34246 charge exclusions 0 corner exclusions 1627 suffix hits 2963 repeated partial tilings"], "profile": "2333", "result": "physical center"}
+{"caps": "1013", "counts": ["isometry 3; 4944 cycles 304989 central calls 81778 charge exclusions 8 corner exclusions 6017 suffix hits 4312 repeated partial tilings"], "profile": "2333", "result": "physical center"}
+{"caps": "1022", "counts": ["isometry 5; 5700 cycles 236983 central calls 141049 charge exclusions 50 corner exclusions 3778 suffix hits 3013 repeated partial tilings"], "profile": "2333", "result": "physical center"}
+{"caps": "1031", "counts": ["isometry 5; 3298 cycles 136760 central calls 46409 charge exclusions 66 corner exclusions 2391 suffix hits 1758 repeated partial tilings"], "profile": "2333", "result": "physical center"}
+{"caps": "1103", "counts": ["isometry 6; 4904 cycles 288588 central calls 70560 charge exclusions 40 corner exclusions 5044 suffix hits 3932 repeated partial tilings"], "profile": "2333", "result": "physical center"}
+{"caps": "1112", "counts": ["isometry 6; 11467 cycles 418807 central calls 131501 charge exclusions 15 corner exclusions 6754 suffix hits 6578 repeated partial tilings"], "profile": "2333", "result": "physical center"}
+{"caps": "1121", "counts": ["isometry 1; 7420 cycles 33891 central calls 123583 charge exclusions 56 corner exclusions 108 suffix hits 480 repeated partial tilings"], "profile": "2333", "result": "physical center"}
+{"caps": "1202", "counts": ["isometry 6; 7006 cycles 352931 central calls 114652 charge exclusions 256 corner exclusions 5922 suffix hits 6098 repeated partial tilings"], "profile": "2333", "result": "physical center"}
+{"caps": "2003", "counts": ["isometry 3; 2039 cycles 96159 central calls 45897 charge exclusions 0 corner exclusions 586 suffix hits 1541 repeated partial tilings"], "profile": "2333", "result": "physical center"}
+{"caps": "2012", "counts": ["isometry 3; 4931 cycles 306712 central calls 64407 charge exclusions 116 corner exclusions 6289 suffix hits 4301 repeated partial tilings"], "profile": "2333", "result": "physical center"}
+{"caps": "0004", "counts": ["isometry 5; 1459 cycles 5447 central calls 24447 charge exclusions 0 corner exclusions 50 suffix hits 78 repeated partial tilings"], "profile": "2334", "result": "physical center"}
+{"caps": "0013", "counts": ["isometry 0; 3249 cycles 21782 central calls 97676 charge exclusions 18 corner exclusions 58 suffix hits 290 repeated partial tilings"], "profile": "2334", "result": "physical center"}
+{"caps": "0022", "counts": ["isometry 5; 4118 cycles 70850 central calls 179118 charge exclusions 18 corner exclusions 1145 suffix hits 1031 repeated partial tilings"], "profile": "2334", "result": "physical center"}
+{"caps": "0031", "counts": ["isometry 1; 2751 cycles 505313 central calls 33256 charge exclusions 30 corner exclusions 11506 suffix hits 4935 repeated partial tilings"], "profile": "2334", "result": "physical center"}
+{"caps": "0040", "counts": ["isometry 1; 314 cycles 3382 central calls 2640 charge exclusions 1 corner exclusions 0 suffix hits 40 repeated partial tilings"], "profile": "2334", "result": "physical center"}
+{"caps": "0103", "counts": ["isometry 0; 6685 cycles 248623 central calls 168063 charge exclusions 296 corner exclusions 3051 suffix hits 4225 repeated partial tilings"], "profile": "2334", "result": "physical center"}
+{"caps": "0112", "counts": ["isometry 0; 14870 cycles 391748 central calls 541888 charge exclusions 413 corner exclusions 4601 suffix hits 6458 repeated partial tilings"], "profile": "2334", "result": "physical center"}
+{"caps": "0121", "counts": ["isometry 0; 10971 cycles 277868 central calls 345235 charge exclusions 282 corner exclusions 2427 suffix hits 4390 repeated partial tilings"], "profile": "2334", "result": "physical center"}
+{"caps": "0130", "counts": ["isometry 4; 2248 cycles 1758 central calls 14106 charge exclusions 71 corner exclusions 4 suffix hits 44 repeated partial tilings"], "profile": "2334", "result": "physical center"}
+{"caps": "0202", "counts": ["isometry 0; 13060 cycles 296536 central calls 596871 charge exclusions 1390 corner exclusions 3233 suffix hits 5103 repeated partial tilings"], "profile": "2334", "result": "physical center"}
+{"caps": "0211", "counts": ["isometry 4; 13055 cycles 317857 central calls 221889 charge exclusions 394 corner exclusions 3779 suffix hits 6278 repeated partial tilings"], "profile": "2334", "result": "physical center"}
+{"caps": "0220", "counts": ["isometry 4; 3810 cycles 10032 central calls 92299 charge exclusions 79 corner exclusions 49 suffix hits 223 repeated partial tilings"], "profile": "2334", "result": "physical center"}
+{"caps": "0301", "counts": ["isometry 4; 6213 cycles 27945 central calls 109002 charge exclusions 290 corner exclusions 54 suffix hits 604 repeated partial tilings"], "profile": "2334", "result": "physical center"}
+{"caps": "0310", "counts": ["isometry 4; 3567 cycles 9983 central calls 65493 charge exclusions 46 corner exclusions 49 suffix hits 218 repeated partial tilings"], "profile": "2334", "result": "physical center"}
+{"caps": "0400", "counts": ["isometry 2; 841 cycles 154018 central calls 3658 charge exclusions 0 corner exclusions 3655 suffix hits 3395 repeated partial tilings"], "profile": "2334", "result": "physical center"}
+{"caps": "1003", "counts": ["isometry 6; 4557 cycles 718744 central calls 93132 charge exclusions 112 corner exclusions 20617 suffix hits 9337 repeated partial tilings"], "profile": "2334", "result": "physical center"}
+{"caps": "1012", "counts": ["isometry 5; 8518 cycles 1533978 central calls 203528 charge exclusions 327 corner exclusions 37360 suffix hits 21551 repeated partial tilings"], "profile": "2334", "result": "physical center"}
+{"caps": "1021", "counts": ["isometry 5; 7689 cycles 1492040 central calls 125523 charge exclusions 328 corner exclusions 33808 suffix hits 21149 repeated partial tilings"], "profile": "2334", "result": "physical center"}
+{"caps": "1030", "counts": ["isometry 4; 2426 cycles 40918 central calls 20517 charge exclusions 70 corner exclusions 425 suffix hits 402 repeated partial tilings"], "profile": "2334", "result": "physical center"}
+{"caps": "1102", "counts": ["isometry 6; 12386 cycles 1879467 central calls 192148 charge exclusions 261 corner exclusions 54350 suffix hits 21214 repeated partial tilings"], "profile": "2334", "result": "physical center"}
+{"caps": "1111", "counts": ["isometry 1; 16500 cycles 746137 central calls 236078 charge exclusions 317 corner exclusions 14222 suffix hits 9105 repeated partial tilings"], "profile": "2334", "result": "physical center"}
+{"caps": "1120", "counts": ["isometry 1; 6659 cycles 70344 central calls 100326 charge exclusions 63 corner exclusions 483 suffix hits 1321 repeated partial tilings"], "profile": "2334", "result": "physical center"}
+{"caps": "1201", "counts": ["isometry 2; 11931 cycles 741709 central calls 246914 charge exclusions 343 corner exclusions 15031 suffix hits 10936 repeated partial tilings"], "profile": "2334", "result": "physical center"}
+{"caps": "1210", "counts": ["isometry 1; 10046 cycles 111219 central calls 147215 charge exclusions 131 corner exclusions 879 suffix hits 2077 repeated partial tilings"], "profile": "2334", "result": "physical center"}
+{"caps": "1300", "counts": ["isometry 7; 4987 cycles 272553 central calls 45051 charge exclusions 68 corner exclusions 2981 suffix hits 4122 repeated partial tilings"], "profile": "2334", "result": "physical center"}
+{"caps": "2002", "counts": ["isometry 3; 4647 cycles 844840 central calls 120920 charge exclusions 165 corner exclusions 10750 suffix hits 12494 repeated partial tilings"], "profile": "2334", "result": "physical center"}
+{"caps": "2011", "counts": ["isometry 3; 10077 cycles 993609 central calls 193033 charge exclusions 800 corner exclusions 11922 suffix hits 14690 repeated partial tilings"], "profile": "2334", "result": "physical center"}
+{"caps": "2020", "counts": ["isometry 5; 8941 cycles 175538 central calls 96746 charge exclusions 1327 corner exclusions 2185 suffix hits 2776 repeated partial tilings"], "profile": "2334", "result": "physical center"}
+{"caps": "2101", "counts": ["isometry 2; 11621 cycles 572141 central calls 276800 charge exclusions 250 corner exclusions 9877 suffix hits 6993 repeated partial tilings"], "profile": "2334", "result": "physical center"}
+{"caps": "2110", "counts": ["isometry 7; 13299 cycles 304862 central calls 301122 charge exclusions 482 corner exclusions 3929 suffix hits 4705 repeated partial tilings"], "profile": "2334", "result": "physical center"}
+{"caps": "2200", "counts": ["isometry 7; 9396 cycles 361231 central calls 141977 charge exclusions 31 corner exclusions 3608 suffix hits 5418 repeated partial tilings"], "profile": "2334", "result": "physical center"}
+{"caps": "3001", "counts": ["isometry 3; 4940 cycles 838208 central calls 115898 charge exclusions 173 corner exclusions 13972 suffix hits 12681 repeated partial tilings"], "profile": "2334", "result": "physical center"}
+{"caps": "3010", "counts": ["isometry 7; 6595 cycles 374351 central calls 142122 charge exclusions 598 corner exclusions 5331 suffix hits 5712 repeated partial tilings"], "profile": "2334", "result": "physical center"}
+{"caps": "3100", "counts": ["isometry 7; 8283 cycles 288135 central calls 127143 charge exclusions 17 corner exclusions 3224 suffix hits 4555 repeated partial tilings"], "profile": "2334", "result": "physical center"}
+{"caps": "4000", "counts": ["isometry 3; 3323 cycles 277664 central calls 74304 charge exclusions 7 corner exclusions 4955 suffix hits 4008 repeated partial tilings"], "profile": "2334", "result": "physical center"}
+{"caps": "0003", "counts": ["0 physical corner triples, 41423 boundary cycles, 8152 cover nodes"], "profile": "2335", "result": "projected center"}
+{"caps": "0012", "counts": ["0 physical corner triples, 97279 boundary cycles, 126170 cover nodes"], "profile": "2335", "result": "projected center"}
+{"caps": "0021", "counts": ["0 physical corner triples, 65122 boundary cycles, 892321 cover nodes"], "profile": "2335", "result": "projected center"}
+{"caps": "0030", "counts": ["0 physical corner triples, 17080 boundary cycles, 252322 cover nodes"], "profile": "2335", "result": "projected center"}
+{"caps": "0102", "counts": ["0 physical corner triples, 570428 boundary cycles, 225236 cover nodes"], "profile": "2335", "result": "projected center"}
+{"caps": "0111", "counts": ["0 physical corner triples, 582171 boundary cycles, 3109211 cover nodes"], "profile": "2335", "result": "projected center"}
+{"caps": "0120", "counts": ["0 physical corner triples, 291132 boundary cycles, 3109581 cover nodes"], "profile": "2335", "result": "projected center"}
+{"caps": "0201", "counts": ["0 physical corner triples, 1450758 boundary cycles, 960000 cover nodes"], "profile": "2335", "result": "projected center"}
+{"caps": "0210", "counts": ["0 physical corner triples, 1172717 boundary cycles, 3052714 cover nodes"], "profile": "2335", "result": "projected center"}
+{"caps": "0300", "counts": ["0 physical corner triples, 1895370 boundary cycles, 186491 cover nodes"], "profile": "2335", "result": "projected center"}
+{"caps": "1002", "counts": ["0 physical corner triples, 320022 boundary cycles, 166963 cover nodes"], "profile": "2335", "result": "projected center"}
+{"caps": "1011", "counts": ["0 physical corner triples, 476743 boundary cycles, 2000267 cover nodes"], "profile": "2335", "result": "projected center"}
+{"caps": "1020", "counts": ["0 physical corner triples, 343731 boundary cycles, 9011547 cover nodes"], "profile": "2335", "result": "projected center"}
+{"caps": "1101", "counts": ["0 physical corner triples, 1957728 boundary cycles, 1640760 cover nodes"], "profile": "2335", "result": "projected center"}
+{"caps": "1110", "counts": ["0 physical corner triples, 2213061 boundary cycles, 13638133 cover nodes"], "profile": "2335", "result": "projected center"}
+{"caps": "1200", "counts": ["0 physical corner triples, 5746519 boundary cycles, 3278083 cover nodes"], "profile": "2335", "result": "projected center"}
+{"caps": "2001", "counts": ["0 physical corner triples, 1169211 boundary cycles, 930963 cover nodes"], "profile": "2335", "result": "projected center"}
+{"caps": "2010", "counts": ["0 physical corner triples, 1576084 boundary cycles, 9018798 cover nodes"], "profile": "2335", "result": "projected center"}
+{"caps": "2100", "counts": ["0 physical corner triples, 5740594 boundary cycles, 4374386 cover nodes"], "profile": "2335", "result": "projected center"}
+{"caps": "3000", "counts": ["0 physical corner triples, 2601590 boundary cycles, 2206874 cover nodes"], "profile": "2335", "result": "projected center"}
+{"caps": "0002", "counts": ["0 physical corner triples, 20127 boundary cycles, 4649 cover nodes"], "profile": "2336", "result": "projected center"}
+{"caps": "0011", "counts": ["0 physical corner triples, 23139 boundary cycles, 73531 cover nodes"], "profile": "2336", "result": "projected center"}
+{"caps": "0020", "counts": ["0 physical corner triples, 7807 boundary cycles, 18016 cover nodes"], "profile": "2336", "result": "projected center"}
+{"caps": "0101", "counts": ["0 physical corner triples, 128176 boundary cycles, 87632 cover nodes"], "profile": "2336", "result": "projected center"}
+{"caps": "0110", "counts": ["0 physical corner triples, 89185 boundary cycles, 216883 cover nodes"], "profile": "2336", "result": "projected center"}
+{"caps": "0200", "counts": ["0 physical corner triples, 241181 boundary cycles, 111237 cover nodes"], "profile": "2336", "result": "projected center"}
+{"caps": "1001", "counts": ["0 physical corner triples, 94241 boundary cycles, 81618 cover nodes"], "profile": "2336", "result": "projected center"}
+{"caps": "1010", "counts": ["0 physical corner triples, 112588 boundary cycles, 619631 cover nodes"], "profile": "2336", "result": "projected center"}
+{"caps": "1100", "counts": ["0 physical corner triples, 486771 boundary cycles, 372632 cover nodes"], "profile": "2336", "result": "projected center"}
+{"caps": "2000", "counts": ["0 physical corner triples, 306718 boundary cycles, 144298 cover nodes"], "profile": "2336", "result": "projected center"}
+{"caps": "0001", "counts": ["0 physical corner triples, 5371 boundary cycles, 2006 cover nodes"], "profile": "2337", "result": "projected center"}
+{"caps": "0010", "counts": ["0 physical corner triples, 3018 boundary cycles, 1628 cover nodes"], "profile": "2337", "result": "projected center"}
+{"caps": "0100", "counts": ["0 physical corner triples, 20033 boundary cycles, 4343 cover nodes"], "profile": "2337", "result": "projected center"}
+{"caps": "1000", "counts": ["0 physical corner triples, 22190 boundary cycles, 18103 cover nodes"], "profile": "2337", "result": "projected center"}
+{"caps": "0000", "counts": ["0 physical corner triples, 769 boundary cycles, 5 cover nodes"], "profile": "2338", "result": "projected center"}
+{"caps": "0004", "counts": ["isometry 0; 2733 cycles 1596543 central calls 75857 charge exclusions 35 corner exclusions 72140 suffix hits 24110 repeated partial tilings"], "profile": "2343", "result": "physical center"}
+{"caps": "0013", "counts": ["isometry 0; 6432 cycles 1614873 central calls 173550 charge exclusions 51 corner exclusions 72045 suffix hits 24373 repeated partial tilings"], "profile": "2343", "result": "physical center"}
+{"caps": "0022", "counts": ["isometry 5; 8995 cycles 1720719 central calls 225399 charge exclusions 106 corner exclusions 20890 suffix hits 28872 repeated partial tilings"], "profile": "2343", "result": "physical center"}
+{"caps": "0031", "counts": ["isometry 1; 2934 cycles 48543 central calls 30617 charge exclusions 37 corner exclusions 411 suffix hits 414 repeated partial tilings"], "profile": "2343", "result": "physical center"}
+{"caps": "0040", "counts": ["isometry 7; 122 cycles 0 central calls 409 charge exclusions 0 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2343", "result": "physical center"}
+{"caps": "0103", "counts": ["isometry 0; 7888 cycles 1757995 central calls 280300 charge exclusions 373 corner exclusions 74754 suffix hits 27065 repeated partial tilings"], "profile": "2343", "result": "physical center"}
+{"caps": "0112", "counts": ["isometry 0; 17489 cycles 1698656 central calls 684259 charge exclusions 688 corner exclusions 68368 suffix hits 26185 repeated partial tilings"], "profile": "2343", "result": "physical center"}
+{"caps": "0121", "counts": ["isometry 0; 6827 cycles 28265 central calls 271948 charge exclusions 238 corner exclusions 359 suffix hits 449 repeated partial tilings"], "profile": "2343", "result": "physical center"}
+{"caps": "0130", "counts": ["isometry 1; 1151 cycles 2273 central calls 37534 charge exclusions 13 corner exclusions 36 suffix hits 60 repeated partial tilings"], "profile": "2343", "result": "physical center"}
+{"caps": "0202", "counts": ["isometry 4; 15453 cycles 66549 central calls 243148 charge exclusions 1210 corner exclusions 418 suffix hits 1140 repeated partial tilings"], "profile": "2343", "result": "physical center"}
+{"caps": "0211", "counts": ["isometry 4; 6234 cycles 61969 central calls 117585 charge exclusions 155 corner exclusions 1142 suffix hits 1131 repeated partial tilings"], "profile": "2343", "result": "physical center"}
+{"caps": "0220", "counts": ["isometry 1; 2116 cycles 9421 central calls 104290 charge exclusions 80 corner exclusions 36 suffix hits 221 repeated partial tilings"], "profile": "2343", "result": "physical center"}
+{"caps": "0301", "counts": ["isometry 1; 2042 cycles 41902 central calls 22168 charge exclusions 64 corner exclusions 408 suffix hits 388 repeated partial tilings"], "profile": "2343", "result": "physical center"}
+{"caps": "1003", "counts": ["isometry 6; 5680 cycles 1268792 central calls 114837 charge exclusions 90 corner exclusions 24410 suffix hits 21175 repeated partial tilings"], "profile": "2343", "result": "physical center"}
+{"caps": "1012", "counts": ["isometry 3; 10395 cycles 2385573 central calls 203892 charge exclusions 202 corner exclusions 51144 suffix hits 35585 repeated partial tilings"], "profile": "2343", "result": "physical center"}
+{"caps": "1021", "counts": ["isometry 5; 6457 cycles 156963 central calls 125421 charge exclusions 163 corner exclusions 2648 suffix hits 2597 repeated partial tilings"], "profile": "2343", "result": "physical center"}
+{"caps": "1102", "counts": ["isometry 6; 11095 cycles 1209254 central calls 218626 charge exclusions 375 corner exclusions 23093 suffix hits 19900 repeated partial tilings"], "profile": "2343", "result": "physical center"}
+{"caps": "1111", "counts": ["isometry 1; 10472 cycles 96755 central calls 272182 charge exclusions 164 corner exclusions 1275 suffix hits 1767 repeated partial tilings"], "profile": "2343", "result": "physical center"}
+{"caps": "2002", "counts": ["isometry 3; 8886 cycles 2629336 central calls 179418 charge exclusions 182 corner exclusions 52880 suffix hits 40762 repeated partial tilings"], "profile": "2343", "result": "physical center"}
+{"caps": "0003", "counts": ["isometry 0; 4893 cycles 154472 central calls 121324 charge exclusions 498 corner exclusions 3336 suffix hits 2466 repeated partial tilings"], "profile": "2344", "result": "physical center"}
+{"caps": "0012", "counts": ["isometry 0; 10094 cycles 194769 central calls 277409 charge exclusions 1021 corner exclusions 3832 suffix hits 3173 repeated partial tilings"], "profile": "2344", "result": "physical center"}
+{"caps": "0021", "counts": ["isometry 0; 6810 cycles 57987 central calls 197658 charge exclusions 368 corner exclusions 545 suffix hits 860 repeated partial tilings"], "profile": "2344", "result": "physical center"}
+{"caps": "0030", "counts": ["isometry 7; 469 cycles 0 central calls 1916 charge exclusions 50 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2344", "result": "physical center"}
+{"caps": "0102", "counts": ["isometry 0; 12773 cycles 577787 central calls 431325 charge exclusions 1890 corner exclusions 22987 suffix hits 8102 repeated partial tilings"], "profile": "2344", "result": "physical center"}
+{"caps": "0111", "counts": ["isometry 0; 13740 cycles 493760 central calls 543755 charge exclusions 1761 corner exclusions 20245 suffix hits 6669 repeated partial tilings"], "profile": "2344", "result": "physical center"}
+{"caps": "0120", "counts": ["isometry 1; 3075 cycles 6478 central calls 42639 charge exclusions 333 corner exclusions 37 suffix hits 111 repeated partial tilings"], "profile": "2344", "result": "physical center"}
+{"caps": "0201", "counts": ["isometry 4; 11786 cycles 21256 central calls 131052 charge exclusions 1492 corner exclusions 82 suffix hits 302 repeated partial tilings"], "profile": "2344", "result": "physical center"}
+{"caps": "0210", "counts": ["isometry 4; 5301 cycles 21350 central calls 69453 charge exclusions 669 corner exclusions 82 suffix hits 324 repeated partial tilings"], "profile": "2344", "result": "physical center"}
+{"caps": "0300", "counts": ["isometry 4; 2169 cycles 15952 central calls 24423 charge exclusions 309 corner exclusions 82 suffix hits 224 repeated partial tilings"], "profile": "2344", "result": "physical center"}
+{"caps": "1002", "counts": ["isometry 3; 9396 cycles 665384 central calls 193152 charge exclusions 730 corner exclusions 9496 suffix hits 11004 repeated partial tilings"], "profile": "2344", "result": "physical center"}
+{"caps": "1011", "counts": ["isometry 0; 12909 cycles 353162 central calls 234516 charge exclusions 1132 corner exclusions 3379 suffix hits 5910 repeated partial tilings"], "profile": "2344", "result": "physical center"}
+{"caps": "1020", "counts": ["isometry 4; 5458 cycles 29823 central calls 32764 charge exclusions 587 corner exclusions 163 suffix hits 435 repeated partial tilings"], "profile": "2344", "result": "physical center"}
+{"caps": "1101", "counts": ["isometry 2; 14895 cycles 499919 central calls 299229 charge exclusions 1138 corner exclusions 8712 suffix hits 6931 repeated partial tilings"], "profile": "2344", "result": "physical center"}
+{"caps": "1110", "counts": ["isometry 1; 10963 cycles 62746 central calls 115006 charge exclusions 893 corner exclusions 595 suffix hits 1013 repeated partial tilings"], "profile": "2344", "result": "physical center"}
+{"caps": "1200", "counts": ["isometry 7; 7716 cycles 123234 central calls 165315 charge exclusions 594 corner exclusions 1806 suffix hits 2036 repeated partial tilings"], "profile": "2344", "result": "physical center"}
+{"caps": "2001", "counts": ["isometry 3; 11311 cycles 785590 central calls 225385 charge exclusions 967 corner exclusions 11043 suffix hits 12722 repeated partial tilings"], "profile": "2344", "result": "physical center"}
+{"caps": "2010", "counts": ["isometry 3; 13449 cycles 297430 central calls 282514 charge exclusions 1950 corner exclusions 3307 suffix hits 4316 repeated partial tilings"], "profile": "2344", "result": "physical center"}
+{"caps": "2100", "counts": ["isometry 7; 10576 cycles 214038 central calls 234921 charge exclusions 793 corner exclusions 2762 suffix hits 3543 repeated partial tilings"], "profile": "2344", "result": "physical center"}
+{"caps": "3000", "counts": ["isometry 7; 4867 cycles 202099 central calls 121913 charge exclusions 337 corner exclusions 2745 suffix hits 3391 repeated partial tilings"], "profile": "2344", "result": "physical center"}
+{"caps": "0002", "counts": ["0 physical corner triples, 426688 boundary cycles, 80502 cover nodes"], "profile": "2345", "result": "projected center"}
+{"caps": "0011", "counts": ["0 physical corner triples, 512288 boundary cycles, 753204 cover nodes"], "profile": "2345", "result": "projected center"}
+{"caps": "0020", "counts": ["0 physical corner triples, 179822 boundary cycles, 1535395 cover nodes"], "profile": "2345", "result": "projected center"}
+{"caps": "0101", "counts": ["0 physical corner triples, 1973161 boundary cycles, 501109 cover nodes"], "profile": "2345", "result": "projected center"}
+{"caps": "0110", "counts": ["0 physical corner triples, 1666046 boundary cycles, 1729618 cover nodes"], "profile": "2345", "result": "projected center"}
+{"caps": "0200", "counts": ["0 physical corner triples, 4059881 boundary cycles, 694519 cover nodes"], "profile": "2345", "result": "projected center"}
+{"caps": "1001", "counts": ["0 physical corner triples, 1757050 boundary cycles, 714090 cover nodes"], "profile": "2345", "result": "projected center"}
+{"caps": "1010", "counts": ["0 physical corner triples, 2392271 boundary cycles, 5313595 cover nodes"], "profile": "2345", "result": "projected center"}
+{"caps": "1100", "counts": ["0 physical corner triples, 8446345 boundary cycles, 2174258 cover nodes"], "profile": "2345", "result": "projected center"}
+{"caps": "2000", "counts": ["0 physical corner triples, 5614193 boundary cycles, 2721202 cover nodes"], "profile": "2345", "result": "projected center"}
+{"caps": "0001", "counts": ["0 physical corner triples, 93062 boundary cycles, 27046 cover nodes"], "profile": "2346", "result": "projected center"}
+{"caps": "0010", "counts": ["0 physical corner triples, 63562 boundary cycles, 136730 cover nodes"], "profile": "2346", "result": "projected center"}
+{"caps": "0100", "counts": ["0 physical corner triples, 314730 boundary cycles, 50357 cover nodes"], "profile": "2346", "result": "projected center"}
+{"caps": "1000", "counts": ["0 physical corner triples, 431839 boundary cycles, 170613 cover nodes"], "profile": "2346", "result": "projected center"}
+{"caps": "0000", "counts": ["0 physical corner triples, 12103 boundary cycles, 3864 cover nodes"], "profile": "2347", "result": "projected center"}
+{"caps": "0001", "counts": ["0 physical corner triples, 402046 boundary cycles, 192728 cover nodes"], "profile": "2355", "result": "projected center"}
+{"caps": "0010", "counts": ["0 physical corner triples, 65268 boundary cycles, 22837 cover nodes"], "profile": "2355", "result": "projected center"}
+{"caps": "0100", "counts": ["0 physical corner triples, 423979 boundary cycles, 473042 cover nodes"], "profile": "2355", "result": "projected center"}
+{"caps": "1000", "counts": ["0 physical corner triples, 1989903 boundary cycles, 1010780 cover nodes"], "profile": "2355", "result": "projected center"}
+{"caps": "0000", "counts": ["0 physical corner triples, 65268 boundary cycles, 22837 cover nodes"], "profile": "2356", "result": "projected center"}
+{"caps": "0000", "counts": ["0 physical corner triples, 65268 boundary cycles, 22837 cover nodes"], "profile": "2365", "result": "projected center"}
+{"caps": "0004", "counts": ["isometry 0; 213 cycles 14737 central calls 220 charge exclusions 0 corner exclusions 108 suffix hits 321 repeated partial tilings"], "profile": "2424", "result": "physical center"}
+{"caps": "0013", "counts": ["isometry 0; 2440 cycles 21666 central calls 4275 charge exclusions 0 corner exclusions 214 suffix hits 421 repeated partial tilings"], "profile": "2424", "result": "physical center"}
+{"caps": "0022", "counts": ["isometry 0; 4520 cycles 59037 central calls 5448 charge exclusions 0 corner exclusions 728 suffix hits 922 repeated partial tilings"], "profile": "2424", "result": "physical center"}
+{"caps": "0103", "counts": ["isometry 0; 2638 cycles 162260 central calls 63586 charge exclusions 32 corner exclusions 2708 suffix hits 2619 repeated partial tilings"], "profile": "2424", "result": "physical center"}
+{"caps": "0112", "counts": ["isometry 5; 7972 cycles 326562 central calls 176334 charge exclusions 35 corner exclusions 5384 suffix hits 5394 repeated partial tilings"], "profile": "2424", "result": "physical center"}
+{"caps": "0121", "counts": ["isometry 5; 6869 cycles 152777 central calls 110794 charge exclusions 4 corner exclusions 2888 suffix hits 2148 repeated partial tilings"], "profile": "2424", "result": "physical center"}
+{"caps": "0130", "counts": ["isometry 5; 1746 cycles 115254 central calls 15605 charge exclusions 4 corner exclusions 2312 suffix hits 1637 repeated partial tilings"], "profile": "2424", "result": "physical center"}
+{"caps": "0202", "counts": ["isometry 0; 8634 cycles 227093 central calls 190640 charge exclusions 378 corner exclusions 4077 suffix hits 3406 repeated partial tilings"], "profile": "2424", "result": "physical center"}
+{"caps": "0211", "counts": ["isometry 4; 8254 cycles 191359 central calls 130842 charge exclusions 100 corner exclusions 1904 suffix hits 3164 repeated partial tilings"], "profile": "2424", "result": "physical center"}
+{"caps": "0220", "counts": ["isometry 1; 2732 cycles 18064 central calls 66102 charge exclusions 8 corner exclusions 72 suffix hits 269 repeated partial tilings"], "profile": "2424", "result": "physical center"}
+{"caps": "1111", "counts": ["isometry 0; 13956 cycles 413910 central calls 153516 charge exclusions 50 corner exclusions 7307 suffix hits 5690 repeated partial tilings"], "profile": "2424", "result": "physical center"}
+{"caps": "0003", "counts": ["0 physical corner triples, 7393 boundary cycles, 367547 cover nodes"], "profile": "2425", "result": "projected center"}
+{"caps": "0012", "counts": ["0 physical corner triples, 19116 boundary cycles, 528762 cover nodes"], "profile": "2425", "result": "projected center"}
+{"caps": "0102", "counts": ["0 physical corner triples, 143971 boundary cycles, 2762130 cover nodes"], "profile": "2425", "result": "projected center"}
+{"caps": "0111", "counts": ["0 physical corner triples, 165789 boundary cycles, 2616852 cover nodes"], "profile": "2425", "result": "projected center"}
+{"caps": "0120", "counts": ["0 physical corner triples, 71344 boundary cycles, 2246618 cover nodes"], "profile": "2425", "result": "projected center"}
+{"caps": "0201", "counts": ["0 physical corner triples, 527656 boundary cycles, 2855889 cover nodes"], "profile": "2425", "result": "projected center"}
+{"caps": "0210", "counts": ["0 physical corner triples, 386958 boundary cycles, 2772156 cover nodes"], "profile": "2425", "result": "projected center"}
+{"caps": "0300", "counts": ["0 physical corner triples, 832634 boundary cycles, 378166 cover nodes"], "profile": "2425", "result": "projected center"}
+{"caps": "1101", "counts": ["0 physical corner triples, 1052358 boundary cycles, 6076745 cover nodes"], "profile": "2425", "result": "projected center"}
+{"caps": "1200", "counts": ["0 physical corner triples, 2784993 boundary cycles, 1613999 cover nodes"], "profile": "2425", "result": "projected center"}
+{"caps": "0002", "counts": ["0 physical corner triples, 3069 boundary cycles, 40868 cover nodes"], "profile": "2426", "result": "projected center"}
+{"caps": "0011", "counts": ["0 physical corner triples, 6120 boundary cycles, 53437 cover nodes"], "profile": "2426", "result": "projected center"}
+{"caps": "0101", "counts": ["0 physical corner triples, 44288 boundary cycles, 202435 cover nodes"], "profile": "2426", "result": "projected center"}
+{"caps": "0110", "counts": ["0 physical corner triples, 30762 boundary cycles, 177707 cover nodes"], "profile": "2426", "result": "projected center"}
+{"caps": "0200", "counts": ["0 physical corner triples, 103548 boundary cycles, 69551 cover nodes"], "profile": "2426", "result": "projected center"}
+{"caps": "1100", "counts": ["0 physical corner triples, 286972 boundary cycles, 116921 cover nodes"], "profile": "2426", "result": "projected center"}
+{"caps": "0001", "counts": ["0 physical corner triples, 1150 boundary cycles, 4197 cover nodes"], "profile": "2427", "result": "projected center"}
+{"caps": "0100", "counts": ["0 physical corner triples, 9619 boundary cycles, 6691 cover nodes"], "profile": "2427", "result": "projected center"}
+{"caps": "0000", "counts": ["0 physical corner triples, 208 boundary cycles, 487 cover nodes"], "profile": "2428", "result": "projected center"}
+{"caps": "0003", "counts": ["isometry 6; 7505 cycles 2693413 central calls 111261 charge exclusions 750 corner exclusions 57414 suffix hits 41204 repeated partial tilings"], "profile": "2434", "result": "physical center"}
+{"caps": "0012", "counts": ["isometry 0; 17015 cycles 693371 central calls 275396 charge exclusions 933 corner exclusions 12752 suffix hits 10514 repeated partial tilings"], "profile": "2434", "result": "physical center"}
+{"caps": "0021", "counts": ["isometry 1; 12502 cycles 244868 central calls 88800 charge exclusions 544 corner exclusions 3059 suffix hits 3297 repeated partial tilings"], "profile": "2434", "result": "physical center"}
+{"caps": "0030", "counts": ["isometry 1; 2318 cycles 4098 central calls 8459 charge exclusions 260 corner exclusions 0 suffix hits 48 repeated partial tilings"], "profile": "2434", "result": "physical center"}
+{"caps": "0102", "counts": ["isometry 6; 14843 cycles 4153379 central calls 259286 charge exclusions 1711 corner exclusions 101333 suffix hits 60676 repeated partial tilings"], "profile": "2434", "result": "physical center"}
+{"caps": "0111", "counts": ["isometry 4; 20220 cycles 234219 central calls 222184 charge exclusions 1082 corner exclusions 3283 suffix hits 3795 repeated partial tilings"], "profile": "2434", "result": "physical center"}
+{"caps": "0120", "counts": ["isometry 1; 8284 cycles 9640 central calls 86489 charge exclusions 703 corner exclusions 3 suffix hits 122 repeated partial tilings"], "profile": "2434", "result": "physical center"}
+{"caps": "0201", "counts": ["isometry 4; 11466 cycles 106380 central calls 132171 charge exclusions 1046 corner exclusions 1678 suffix hits 1714 repeated partial tilings"], "profile": "2434", "result": "physical center"}
+{"caps": "1002", "counts": ["isometry 6; 12721 cycles 5295479 central calls 208856 charge exclusions 1350 corner exclusions 113924 suffix hits 79926 repeated partial tilings"], "profile": "2434", "result": "physical center"}
+{"caps": "1011", "counts": ["isometry 5; 20932 cycles 2551441 central calls 418459 charge exclusions 1636 corner exclusions 50006 suffix hits 39919 repeated partial tilings"], "profile": "2434", "result": "physical center"}
+{"caps": "0002", "counts": ["0 physical corner triples, 259875 boundary cycles, 97954 cover nodes"], "profile": "2435", "result": "projected center"}
+{"caps": "0011", "counts": ["0 physical corner triples, 374966 boundary cycles, 976798 cover nodes"], "profile": "2435", "result": "projected center"}
+{"caps": "0020", "counts": ["0 physical corner triples, 221421 boundary cycles, 5241157 cover nodes"], "profile": "2435", "result": "projected center"}
+{"caps": "0101", "counts": ["0 physical corner triples, 1655653 boundary cycles, 911187 cover nodes"], "profile": "2435", "result": "projected center"}
+{"caps": "0110", "counts": ["0 physical corner triples, 1563685 boundary cycles, 9379419 cover nodes"], "profile": "2435", "result": "projected center"}
+{"caps": "0200", "counts": ["0 physical corner triples, 3885018 boundary cycles, 2269763 cover nodes"], "profile": "2435", "result": "projected center"}
+{"caps": "1001", "counts": ["0 physical corner triples, 1517896 boundary cycles, 975264 cover nodes"], "profile": "2435", "result": "projected center"}
+{"caps": "1010", "counts": ["0 physical corner triples, 2092019 boundary cycles, 8932032 cover nodes"], "profile": "2435", "result": "projected center"}
+{"caps": "1100", "counts": ["0 physical corner triples, 9470592 boundary cycles, 4183754 cover nodes"], "profile": "2435", "result": "projected center"}
+{"caps": "2000", "counts": ["0 physical corner triples, 4873649 boundary cycles, 3858382 cover nodes"], "profile": "2435", "result": "projected center"}
+{"caps": "0001", "counts": ["0 physical corner triples, 71503 boundary cycles, 39214 cover nodes"], "profile": "2436", "result": "projected center"}
+{"caps": "0010", "counts": ["0 physical corner triples, 74441 boundary cycles, 412176 cover nodes"], "profile": "2436", "result": "projected center"}
+{"caps": "0100", "counts": ["0 physical corner triples, 349868 boundary cycles, 223384 cover nodes"], "profile": "2436", "result": "projected center"}
+{"caps": "1000", "counts": ["0 physical corner triples, 425204 boundary cycles, 231418 cover nodes"], "profile": "2436", "result": "projected center"}
+{"caps": "0000", "counts": ["0 physical corner triples, 15180 boundary cycles, 12262 cover nodes"], "profile": "2437", "result": "projected center"}
+{"caps": "0002", "counts": ["isometry 6; 9316 cycles 346365 central calls 146256 charge exclusions 2709 corner exclusions 5392 suffix hits 5816 repeated partial tilings"], "profile": "2444", "result": "physical center"}
+{"caps": "0011", "counts": ["isometry 0; 13371 cycles 353304 central calls 234661 charge exclusions 3667 corner exclusions 5834 suffix hits 5412 repeated partial tilings"], "profile": "2444", "result": "physical center"}
+{"caps": "0020", "counts": ["isometry 1; 4796 cycles 11665 central calls 26345 charge exclusions 2166 corner exclusions 156 suffix hits 91 repeated partial tilings"], "profile": "2444", "result": "physical center"}
+{"caps": "0101", "counts": ["isometry 2; 15237 cycles 314709 central calls 128336 charge exclusions 4665 corner exclusions 5757 suffix hits 4444 repeated partial tilings"], "profile": "2444", "result": "physical center"}
+{"caps": "0110", "counts": ["isometry 1; 10106 cycles 23654 central calls 53654 charge exclusions 3338 corner exclusions 271 suffix hits 268 repeated partial tilings"], "profile": "2444", "result": "physical center"}
+{"caps": "1001", "counts": ["isometry 3; 18412 cycles 565695 central calls 320632 charge exclusions 4424 corner exclusions 9853 suffix hits 8970 repeated partial tilings"], "profile": "2444", "result": "physical center"}
+{"caps": "0001", "counts": ["0 physical corner triples, 1168009 boundary cycles, 261184 cover nodes"], "profile": "2445", "result": "projected center"}
+{"caps": "0010", "counts": ["0 physical corner triples, 1317903 boundary cycles, 2353944 cover nodes"], "profile": "2445", "result": "projected center"}
+{"caps": "0100", "counts": ["0 physical corner triples, 5608281 boundary cycles, 1575330 cover nodes"], "profile": "2445", "result": "projected center"}
+{"caps": "1000", "counts": ["0 physical corner triples, 7382919 boundary cycles, 1871889 cover nodes"], "profile": "2445", "result": "projected center"}
+{"caps": "0000", "counts": ["0 physical corner triples, 243034 boundary cycles, 80842 cover nodes"], "profile": "2446", "result": "projected center"}
+{"caps": "0000", "counts": ["0 physical corner triples, 1621390 boundary cycles, 455481 cover nodes"], "profile": "2455", "result": "projected center"}
+{"caps": "0002", "corner_records": 595, "counts": ["isometry 0; 58355 cycles 3620018 central calls 1079807 charge exclusions 0 corner exclusions 83845 suffix hits 59474 repeated partial tilings"], "profile": "2525", "result": "conditional physical center"}
+{"caps": "0011", "corner_records": 948, "counts": ["isometry 0; 103888 cycles 3812627 central calls 1967055 charge exclusions 0 corner exclusions 85339 suffix hits 62676 repeated partial tilings"], "profile": "2525", "result": "conditional physical center"}
+{"caps": "0101", "corner_records": 7652, "counts": ["isometry 0; 6676 cycles 647573 central calls 90722 charge exclusions 1700 corner exclusions 14642 suffix hits 11103 repeated partial tilings"], "profile": "2525", "result": "conditional physical center"}
+{"caps": "0110", "corner_records": 6161, "counts": ["isometry 1; 3952 cycles 408573 central calls 67094 charge exclusions 780 corner exclusions 5482 suffix hits 6242 repeated partial tilings"], "profile": "2525", "result": "conditional physical center"}
+{"caps": "0001", "corner_records": 518, "counts": ["isometry 5; 24358 cycles 280076 central calls 551165 charge exclusions 0 corner exclusions 4005 suffix hits 5272 repeated partial tilings"], "profile": "2526", "result": "conditional physical center"}
+{"caps": "0100", "corner_records": 3788, "counts": ["isometry 0; 99709 cycles 395154 central calls 2196559 charge exclusions 0 corner exclusions 5298 suffix hits 7413 repeated partial tilings"], "profile": "2526", "result": "conditional physical center"}
+{"caps": "0000", "corner_records": 304, "counts": ["isometry 0; 5640 cycles 7891 central calls 131462 charge exclusions 0 corner exclusions 4 suffix hits 230 repeated partial tilings"], "profile": "2527", "result": "conditional physical center"}
+{"caps": "0001", "corner_records": 8342, "counts": ["isometry 0; 730738 cycles 4318477 central calls 14436075 charge exclusions 0 corner exclusions 80849 suffix hits 74713 repeated partial tilings"], "profile": "2535", "result": "conditional physical center"}
+{"caps": "0010", "corner_records": 5234, "counts": ["isometry 0; 790733 cycles 4307269 central calls 17220074 charge exclusions 0 corner exclusions 79527 suffix hits 74295 repeated partial tilings"], "profile": "2535", "result": "conditional physical center"}
+{"caps": "0000", "corner_records": 4283, "counts": ["isometry 0; 162600 cycles 134296 central calls 3309601 charge exclusions 0 corner exclusions 1383 suffix hits 2514 repeated partial tilings"], "profile": "2536", "result": "conditional physical center"}
+{"caps": "0000", "corner_records": 477129, "counts": ["isometry 1; 2968 cycles 3281 central calls 0 charge exclusions 2858 corner exclusions 0 suffix hits 72 repeated partial tilings"], "profile": "2545", "result": "conditional physical center"}
+{"caps": "0000", "corner_records": 1668, "counts": ["isometry 0; 454 cycles 30 central calls 0 charge exclusions 446 corner exclusions 0 suffix hits 0 repeated partial tilings"], "profile": "2626", "result": "conditional physical center"}
+{"caps": "0003", "counts": ["0 physical corner triples, 13989 boundary cycles, 199407 cover nodes"], "profile": "3235", "result": "projected center"}
+{"caps": "0012", "counts": ["0 physical corner triples, 44576 boundary cycles, 334108 cover nodes"], "profile": "3235", "result": "projected center"}
+{"caps": "0102", "counts": ["0 physical corner triples, 237992 boundary cycles, 2528938 cover nodes"], "profile": "3235", "result": "projected center"}
+{"caps": "0111", "counts": ["0 physical corner triples, 433462 boundary cycles, 2740452 cover nodes"], "profile": "3235", "result": "projected center"}
+{"caps": "0120", "counts": ["0 physical corner triples, 224770 boundary cycles, 2505219 cover nodes"], "profile": "3235", "result": "projected center"}
+{"caps": "0201", "counts": ["0 physical corner triples, 1636030 boundary cycles, 2074802 cover nodes"], "profile": "3235", "result": "projected center"}
+{"caps": "0210", "counts": ["0 physical corner triples, 1486153 boundary cycles, 2316080 cover nodes"], "profile": "3235", "result": "projected center"}
+{"caps": "0300", "counts": ["0 physical corner triples, 2658000 boundary cycles, 308263 cover nodes"], "profile": "3235", "result": "projected center"}
+{"caps": "1101", "counts": ["0 physical corner triples, 1788756 boundary cycles, 6404891 cover nodes"], "profile": "3235", "result": "projected center"}
+{"caps": "1200", "counts": ["0 physical corner triples, 5527172 boundary cycles, 1852954 cover nodes"], "profile": "3235", "result": "projected center"}
+{"caps": "0002", "counts": ["0 physical corner triples, 5472 boundary cycles, 16774 cover nodes"], "profile": "3236", "result": "projected center"}
+{"caps": "0011", "counts": ["0 physical corner triples, 10928 boundary cycles, 25540 cover nodes"], "profile": "3236", "result": "projected center"}
+{"caps": "0101", "counts": ["0 physical corner triples, 73311 boundary cycles, 180937 cover nodes"], "profile": "3236", "result": "projected center"}
+{"caps": "0110", "counts": ["0 physical corner triples, 70647 boundary cycles, 186045 cover nodes"], "profile": "3236", "result": "projected center"}
+{"caps": "0200", "counts": ["0 physical corner triples, 331964 boundary cycles, 51839 cover nodes"], "profile": "3236", "result": "projected center"}
+{"caps": "1100", "counts": ["0 physical corner triples, 347290 boundary cycles, 109884 cover nodes"], "profile": "3236", "result": "projected center"}
+{"caps": "0001", "counts": ["0 physical corner triples, 1419 boundary cycles, 977 cover nodes"], "profile": "3237", "result": "projected center"}
+{"caps": "0100", "counts": ["0 physical corner triples, 11357 boundary cycles, 1261 cover nodes"], "profile": "3237", "result": "projected center"}
+{"caps": "0000", "counts": ["0 physical corner triples, 184 boundary cycles, 0 cover nodes"], "profile": "3238", "result": "projected center"}
+{"caps": "0002", "counts": ["0 physical corner triples, 181299 boundary cycles, 28647 cover nodes"], "profile": "3245", "result": "projected center"}
+{"caps": "0011", "counts": ["0 physical corner triples, 324235 boundary cycles, 195881 cover nodes"], "profile": "3245", "result": "projected center"}
+{"caps": "0020", "counts": ["0 physical corner triples, 135153 boundary cycles, 325441 cover nodes"], "profile": "3245", "result": "projected center"}
+{"caps": "0101", "counts": ["0 physical corner triples, 1979916 boundary cycles, 181171 cover nodes"], "profile": "3245", "result": "projected center"}
+{"caps": "0110", "counts": ["0 physical corner triples, 1803457 boundary cycles, 898221 cover nodes"], "profile": "3245", "result": "projected center"}
+{"caps": "0200", "counts": ["0 physical corner triples, 5101742 boundary cycles, 376510 cover nodes"], "profile": "3245", "result": "projected center"}
+{"caps": "1001", "counts": ["0 physical corner triples, 1651091 boundary cycles, 259077 cover nodes"], "profile": "3245", "result": "projected center"}
+{"caps": "1010", "counts": ["0 physical corner triples, 1621185 boundary cycles, 2181721 cover nodes"], "profile": "3245", "result": "projected center"}
+{"caps": "1100", "counts": ["0 physical corner triples, 7818042 boundary cycles, 1237686 cover nodes"], "profile": "3245", "result": "projected center"}
+{"caps": "2000", "counts": ["0 physical corner triples, 5875576 boundary cycles, 1195977 cover nodes"], "profile": "3245", "result": "projected center"}
+{"caps": "0001", "counts": ["0 physical corner triples, 53350 boundary cycles, 5590 cover nodes"], "profile": "3246", "result": "projected center"}
+{"caps": "0010", "counts": ["0 physical corner triples, 43484 boundary cycles, 24843 cover nodes"], "profile": "3246", "result": "projected center"}
+{"caps": "0100", "counts": ["0 physical corner triples, 354035 boundary cycles, 26532 cover nodes"], "profile": "3246", "result": "projected center"}
+{"caps": "1000", "counts": ["0 physical corner triples, 307455 boundary cycles, 43455 cover nodes"], "profile": "3246", "result": "projected center"}
+{"caps": "0000", "counts": ["0 physical corner triples, 7318 boundary cycles, 977 cover nodes"], "profile": "3247", "result": "projected center"}
+{"caps": "0004", "counts": ["isometry 0; 2388 cycles 141490 central calls 32644 charge exclusions 0 corner exclusions 940 suffix hits 2300 repeated partial tilings"], "profile": "3333", "result": "physical center"}
+{"caps": "0013", "counts": ["isometry 5; 8420 cycles 200032 central calls 152622 charge exclusions 239 corner exclusions 2248 suffix hits 2825 repeated partial tilings"], "profile": "3333", "result": "physical center"}
+{"caps": "0022", "counts": ["isometry 0; 7878 cycles 255748 central calls 214780 charge exclusions 198 corner exclusions 3848 suffix hits 2988 repeated partial tilings"], "profile": "3333", "result": "physical center"}
+{"caps": "0103", "counts": ["isometry 0; 9264 cycles 881870 central calls 119619 charge exclusions 1122 corner exclusions 24696 suffix hits 9131 repeated partial tilings"], "profile": "3333", "result": "physical center"}
+{"caps": "0112", "counts": ["isometry 0; 17369 cycles 982417 central calls 243915 charge exclusions 1174 corner exclusions 27701 suffix hits 9629 repeated partial tilings"], "profile": "3333", "result": "physical center"}
+{"caps": "0121", "counts": ["isometry 0; 17136 cycles 1029343 central calls 267581 charge exclusions 1412 corner exclusions 30494 suffix hits 10924 repeated partial tilings"], "profile": "3333", "result": "physical center"}
+{"caps": "0202", "counts": ["isometry 0; 13412 cycles 752664 central calls 205243 charge exclusions 2024 corner exclusions 23710 suffix hits 7138 repeated partial tilings"], "profile": "3333", "result": "physical center"}
+{"caps": "1111", "counts": ["isometry 0; 31456 cycles 1422159 central calls 322738 charge exclusions 1328 corner exclusions 35626 suffix hits 17915 repeated partial tilings"], "profile": "3333", "result": "physical center"}
+{"caps": "0003", "counts": ["isometry 5; 6455 cycles 122323 central calls 90661 charge exclusions 976 corner exclusions 2180 suffix hits 1495 repeated partial tilings"], "profile": "3334", "result": "physical center"}
+{"caps": "0012", "counts": ["isometry 0; 14802 cycles 316973 central calls 305253 charge exclusions 1705 corner exclusions 4406 suffix hits 3801 repeated partial tilings"], "profile": "3334", "result": "physical center"}
+{"caps": "0102", "counts": ["isometry 0; 21032 cycles 1333192 central calls 262625 charge exclusions 4056 corner exclusions 32416 suffix hits 18190 repeated partial tilings"], "profile": "3334", "result": "physical center"}
+{"caps": "0111", "counts": ["isometry 4; 29814 cycles 2221369 central calls 650157 charge exclusions 5089 corner exclusions 47991 suffix hits 32381 repeated partial tilings"], "profile": "3334", "result": "physical center"}
+{"caps": "0120", "counts": ["isometry 4; 15905 cycles 1871139 central calls 478846 charge exclusions 2496 corner exclusions 41373 suffix hits 26117 repeated partial tilings"], "profile": "3334", "result": "physical center"}
+{"caps": "0201", "counts": ["isometry 2; 21829 cycles 1925551 central calls 383706 charge exclusions 3802 corner exclusions 38944 suffix hits 27110 repeated partial tilings"], "profile": "3334", "result": "physical center"}
+{"caps": "0210", "counts": ["isometry 4; 18500 cycles 2191164 central calls 478586 charge exclusions 2897 corner exclusions 47531 suffix hits 30970 repeated partial tilings"], "profile": "3334", "result": "physical center"}
+{"caps": "0300", "counts": ["isometry 4; 11560 cycles 2112109 central calls 228578 charge exclusions 2158 corner exclusions 46349 suffix hits 30033 repeated partial tilings"], "profile": "3334", "result": "physical center"}
+{"caps": "1101", "counts": ["isometry 6; 36281 cycles 2240607 central calls 668214 charge exclusions 4481 corner exclusions 49019 suffix hits 34011 repeated partial tilings"], "profile": "3334", "result": "physical center"}
+{"caps": "1200", "counts": ["isometry 7; 26916 cycles 2286119 central calls 557135 charge exclusions 2834 corner exclusions 46520 suffix hits 34024 repeated partial tilings"], "profile": "3334", "result": "physical center"}
+{"caps": "0002", "counts": ["0 physical corner triples, 641444 boundary cycles, 13975887 cover nodes"], "profile": "3335", "result": "projected center"}
+{"caps": "0011", "counts": ["0 physical corner triples, 1158822 boundary cycles, 15795140 cover nodes"], "profile": "3335", "result": "projected center"}
+{"caps": "0101", "counts": ["0 physical corner triples, 5604214 boundary cycles, 19303636 cover nodes"], "profile": "3335", "result": "projected center"}
+{"caps": "0110", "counts": ["0 physical corner triples, 4769497 boundary cycles, 18993941 cover nodes"], "profile": "3335", "result": "projected center"}
+{"caps": "0200", "counts": ["0 physical corner triples, 12013254 boundary cycles, 5538888 cover nodes"], "profile": "3335", "result": "projected center"}
+{"caps": "1100", "counts": ["0 physical corner triples, 22206360 boundary cycles, 9508757 cover nodes"], "profile": "3335", "result": "projected center"}
+{"caps": "0001", "counts": ["0 physical corner triples, 217437 boundary cycles, 1078177 cover nodes"], "profile": "3336", "result": "projected center"}
+{"caps": "0100", "counts": ["0 physical corner triples, 1056131 boundary cycles, 492822 cover nodes"], "profile": "3336", "result": "projected center"}
+{"caps": "0000", "counts": ["0 physical corner triples, 42920 boundary cycles, 28483 cover nodes"], "profile": "3337", "result": "projected center"}
+{"caps": "0002", "counts": ["isometry 0; 19287 cycles 399521 central calls 236390 charge exclusions 8881 corner exclusions 4866 suffix hits 5602 repeated partial tilings"], "profile": "3344", "result": "physical center"}
+{"caps": "0011", "counts": ["isometry 0; 25322 cycles 514317 central calls 397604 charge exclusions 10577 corner exclusions 6343 suffix hits 7449 repeated partial tilings"], "profile": "3344", "result": "physical center"}
+{"caps": "0020", "counts": ["isometry 0; 12330 cycles 318930 central calls 246614 charge exclusions 5848 corner exclusions 3905 suffix hits 5063 repeated partial tilings"], "profile": "3344", "result": "physical center"}
+{"caps": "0101", "counts": ["isometry 0; 32288 cycles 671186 central calls 489432 charge exclusions 13336 corner exclusions 10614 suffix hits 10560 repeated partial tilings"], "profile": "3344", "result": "physical center"}
+{"caps": "1001", "counts": ["isometry 6; 38176 cycles 411143 central calls 608936 charge exclusions 12702 corner exclusions 5356 suffix hits 6758 repeated partial tilings"], "profile": "3344", "result": "physical center"}
+{"caps": "1010", "counts": ["isometry 1; 39642 cycles 518658 central calls 427279 charge exclusions 14514 corner exclusions 5353 suffix hits 8581 repeated partial tilings"], "profile": "3344", "result": "physical center"}
+{"caps": "2000", "counts": ["isometry 3; 22592 cycles 308076 central calls 312624 charge exclusions 7736 corner exclusions 5406 suffix hits 4392 repeated partial tilings"], "profile": "3344", "result": "physical center"}
+{"caps": "0001", "counts": ["0 physical corner triples, 4248291 boundary cycles, 826866 cover nodes"], "profile": "3345", "result": "projected center"}
+{"caps": "0010", "counts": ["0 physical corner triples, 4219043 boundary cycles, 10683264 cover nodes"], "profile": "3345", "result": "projected center"}
+{"caps": "0100", "counts": ["0 physical corner triples, 16883780 boundary cycles, 3817046 cover nodes"], "profile": "3345", "result": "projected center"}
+{"caps": "1000", "counts": ["0 physical corner triples, 20793039 boundary cycles, 7890371 cover nodes"], "profile": "3345", "result": "projected center"}
+{"caps": "0000", "counts": ["0 physical corner triples, 775919 boundary cycles, 257364 cover nodes"], "profile": "3346", "result": "projected center"}
+{"caps": "0000", "counts": ["0 physical corner triples, 3645902 boundary cycles, 2215847 cover nodes"], "profile": "3355", "result": "projected center"}
+{"caps": "0002", "counts": ["isometry 3; 22537 cycles 3313227 central calls 249727 charge exclusions 9210 corner exclusions 60776 suffix hits 52397 repeated partial tilings"], "profile": "3434", "result": "physical center"}
+{"caps": "0011", "counts": ["isometry 0; 40466 cycles 3994406 central calls 596236 charge exclusions 14050 corner exclusions 85063 suffix hits 61774 repeated partial tilings"], "profile": "3434", "result": "physical center"}
+{"caps": "0101", "counts": ["isometry 0; 37041 cycles 5992910 central calls 466735 charge exclusions 12709 corner exclusions 115147 suffix hits 91681 repeated partial tilings"], "profile": "3434", "result": "physical center"}
+{"caps": "0110", "counts": ["isometry 1; 36388 cycles 3631373 central calls 418796 charge exclusions 13860 corner exclusions 66564 suffix hits 58137 repeated partial tilings"], "profile": "3434", "result": "physical center"}
+{"caps": "0001", "counts": ["0 physical corner triples, 3536776 boundary cycles, 14739706 cover nodes"], "profile": "3435", "result": "projected center"}
+{"caps": "0100", "counts": ["0 physical corner triples, 16034497 boundary cycles, 6857738 cover nodes"], "profile": "3435", "result": "projected center"}
+{"caps": "0000", "counts": ["0 physical corner triples, 733092 boundary cycles, 396248 cover nodes"], "profile": "3436", "result": "projected center"}
+{"caps": "0001", "counts": ["isometry 0; 33072 cycles 540201 central calls 122425 charge exclusions 27760 corner exclusions 8690 suffix hits 7146 repeated partial tilings"], "profile": "3444", "result": "physical center"}
+{"caps": "0010", "counts": ["isometry 1; 31703 cycles 507327 central calls 73330 charge exclusions 27329 corner exclusions 6762 suffix hits 8410 repeated partial tilings"], "profile": "3444", "result": "physical center"}
+{"caps": "0000", "counts": ["0 physical corner triples, 12674993 boundary cycles, 4148198 cover nodes"], "profile": "3445", "result": "projected center"}
+{"caps": "0000", "corner_records": 67286, "counts": ["isometry 0; 11548 cycles 35606 central calls 0 charge exclusions 11366 corner exclusions 188 suffix hits 759 repeated partial tilings"], "profile": "3535", "result": "conditional physical center"}
+{"caps": "0001", "counts": ["0 physical corner triples, 1210001 boundary cycles, 942761 cover nodes"], "profile": "4245", "result": "projected center"}
+{"caps": "0100", "counts": ["0 physical corner triples, 7418077 boundary cycles, 698413 cover nodes"], "profile": "4245", "result": "projected center"}
+{"caps": "0000", "counts": ["0 physical corner triples, 221720 boundary cycles, 23847 cover nodes"], "profile": "4246", "result": "projected center"}
+{"caps": "0000", "counts": ["0 physical corner triples, 15860498 boundary cycles, 2091463 cover nodes"], "profile": "4345", "result": "projected center"}
+{"caps": "0000", "counts": ["isometry 0; 25578 cycles 32766 central calls 0 charge exclusions 25244 corner exclusions 347 suffix hits 640 repeated partial tilings"], "profile": "4444", "result": "physical center"}

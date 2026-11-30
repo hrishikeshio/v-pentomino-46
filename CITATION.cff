@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the versioned research paper."
+title: "Exactly 419 V-pentominoes fit in a 46-by-46 square"
+authors:
+  - given-names: "Hrishikesh"
+    family-names: "Huilgolkar"
+version: "1.0.0"
+date-released: 2026-12-01
+repository-code: "https://github.com/hrishikeshio/v-pentomino-46"
+url: "https://github.com/hrishikeshio/v-pentomino-46/releases/tag/v1.0.0"
+preferred-citation:
+  type: report
+  authors:
+    - given-names: "Hrishikesh"
+      family-names: "Huilgolkar"
+  title: "Exactly 419 V-pentominoes fit in a 46-by-46 square"
+  year: 2026
+  month: 12
+  version: "1.0.0"
+  url: "https://github.com/hrishikeshio/v-pentomino-46/releases/tag/v1.0.0"
